@@ -1,3 +1,7 @@
+// db/domain_priority_test.go
+//
+// Test suite.
+
 package db
 
 import (
