@@ -1,4 +1,8 @@
 #!/bin/sh
+# scripts/install.sh
+#
+# Install module.
+
 set -eu
 
 repo_owner="ArnaudGuiovanna"
