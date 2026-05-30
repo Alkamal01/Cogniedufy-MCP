@@ -9,6 +9,7 @@ import (
 	"testing"
 )
 
+// TestBKTUpdateCorrect is an exported function.
 func TestBKTUpdateCorrect(t *testing.T) {
 	state := BKTState{PMastery: 0.5, PLearn: 0.3, PForget: 0.05, PSlip: 0.1, PGuess: 0.2}
 	updated := BKTTransition(BKTObserve(state, true))
