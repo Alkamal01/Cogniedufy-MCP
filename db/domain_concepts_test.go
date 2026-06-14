@@ -1,3 +1,7 @@
+// db/domain_concepts_test.go
+//
+// Test suite.
+
 package db
 
 import (
