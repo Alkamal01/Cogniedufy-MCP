@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/backup.sh
+#
+# Backup module.
+
 # Online backup of the tutor-mcp SQLite database. Safe to run while the
 # server is writing — uses the SQLite "VACUUM INTO" / ".backup" path,
 # which acquires the appropriate locks transparently.
