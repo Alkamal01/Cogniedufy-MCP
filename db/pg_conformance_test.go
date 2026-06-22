@@ -1,3 +1,7 @@
+// db/pg_conformance_test.go
+//
+// Test suite.
+
 package db_test
 
 import (
