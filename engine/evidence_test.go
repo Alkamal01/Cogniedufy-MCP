@@ -14,6 +14,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestBuildEvidenceProfileCountsDiversityRubricAndFilters is an exported function.
 func TestBuildEvidenceProfileCountsDiversityRubricAndFilters(t *testing.T) {
 	now := time.Date(2026, 5, 11, 12, 0, 0, 0, time.UTC)
 	interactions := []*models.Interaction{
