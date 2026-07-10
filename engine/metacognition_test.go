@@ -11,6 +11,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestComputeAutonomyMetrics is an exported function.
 func TestComputeAutonomyMetrics(t *testing.T) {
 	now := time.Now().UTC()
 
