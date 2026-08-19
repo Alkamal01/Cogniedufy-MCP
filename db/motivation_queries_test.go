@@ -1,3 +1,7 @@
+// db/motivation_queries_test.go
+//
+// Test suite.
+
 package db
 
 import (
