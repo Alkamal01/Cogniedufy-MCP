@@ -13,6 +13,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// ptrTime is an internal function.
 func ptrTime(t time.Time) *time.Time { return &t }
 
 func alertStateAtRetention(t *testing.T, concept string, retention float64) *models.ConceptState {
