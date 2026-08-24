@@ -19,6 +19,7 @@ import (
 	"tutor-mcp/store/conformance"
 )
 
+// pgConfCounter is an internal variable.
 var pgConfCounter atomic.Int64
 
 func TestPostgresConformance(t *testing.T) {
