@@ -1,3 +1,7 @@
+// algorithms/individual_bkt_test.go
+//
+// Test suite.
+
 package algorithms
 
 import (
