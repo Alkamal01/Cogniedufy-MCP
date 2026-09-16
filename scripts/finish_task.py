@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/finish_task.py
+#
+# Finish task module.
+
 """Publish an explicitly prepared task: staging commit/push, then main FF/push.
 
 No auto-add, force push, reset, stash, credential or hook-trust bypass. This is
