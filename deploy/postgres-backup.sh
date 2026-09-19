@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# deploy/postgres-backup.sh
+#
+# Postgres backup module.
+
 set -Eeuo pipefail
 
 : "${DATABASE_URL:?DATABASE_URL is required}"
