@@ -1,3 +1,7 @@
+// db/store_test.go
+//
+// Test suite.
+
 package db
 
 import (
