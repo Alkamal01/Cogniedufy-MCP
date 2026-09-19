@@ -1,3 +1,7 @@
+// internal/privatefs/privatefs_windows.go
+//
+// Privatefs windows module.
+
 package privatefs
 
 import (
