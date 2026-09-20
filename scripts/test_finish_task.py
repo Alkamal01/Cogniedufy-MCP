@@ -1,3 +1,7 @@
+# scripts/test_finish_task.py
+#
+# Test suite.
+
 """Offline integration tests: all pushes target disposable local bare repos."""
 
 import contextlib
