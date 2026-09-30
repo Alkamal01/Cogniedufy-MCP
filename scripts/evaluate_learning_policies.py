@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/evaluate_learning_policies.py
+#
+# Evaluate learning policies module.
+
 """Assign participants and describe preregistered delayed learning outcomes.
 
 Inputs are operator-supplied exports, not an independent verification of the
