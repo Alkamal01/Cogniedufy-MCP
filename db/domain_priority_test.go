@@ -13,6 +13,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestMigrate_AddsNullableDomainPriorityRank is an exported function.
 func TestMigrate_AddsNullableDomainPriorityRank(t *testing.T) {
 	store := setupTestDB(t)
 
