@@ -9,6 +9,7 @@ import (
 	"testing"
 )
 
+// TestProfileCLI is an exported function.
 func TestProfileCLI(t *testing.T) {
 	for _, args := range [][]string{{}, {"--local"}, {"--local", "--data-dir", "./profile"}, {"--profile", "hobby"}, {"--profile", "institution"}, {"init", "--profile", "hobby", "--public-url", "https://tutor.example.org"}, {"users", "reset", "alice", "--data-dir", "./hobby"}, {"users", "invite"}, {"users", "list"}, {"users", "disable", "alice"}} {
 		if _, err := parseCommand(args, io.Discard); err != nil {
