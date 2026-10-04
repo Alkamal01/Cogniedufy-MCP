@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/verify-task.sh
+#
+# Verify task module.
+
 set -euo pipefail
 
 task_repo=$(git rev-parse --show-toplevel)
