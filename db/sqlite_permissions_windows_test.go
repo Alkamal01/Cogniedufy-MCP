@@ -1,3 +1,7 @@
+// db/sqlite_permissions_windows_test.go
+//
+// Test suite.
+
 package db
 
 import (
