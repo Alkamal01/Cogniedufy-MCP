@@ -23,6 +23,7 @@ func seedConceptState(t *testing.T, store *Store, concept string, pMastery float
 	}
 }
 
+// insertSimpleInteraction is an internal function.
 func insertSimpleInteraction(t *testing.T, store *Store, concept string, success bool, createdAt time.Time) {
 	t.Helper()
 	succInt := 0
