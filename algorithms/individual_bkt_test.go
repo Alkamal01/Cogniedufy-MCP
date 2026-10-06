@@ -9,6 +9,7 @@ import (
 	"testing"
 )
 
+// TestBKTObserveIndividualizedEmptyProfileUsesErrorTypeObservationParams is an exported function.
 func TestBKTObserveIndividualizedEmptyProfileUsesErrorTypeObservationParams(t *testing.T) {
 	base := BKTState{PMastery: 0.5, PLearn: 0.3, PForget: 0.05, PSlip: 0.1, PGuess: 0.2}
 
