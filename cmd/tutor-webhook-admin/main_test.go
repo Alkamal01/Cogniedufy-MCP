@@ -19,6 +19,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestParseOptionsRequiresExplicitResolutionIdentity is an exported function.
 func TestParseOptionsRequiresExplicitResolutionIdentity(t *testing.T) {
 	for _, args := range [][]string{
 		{"--action=resolve", "--learner=L1", "--outcome=delivered"},
