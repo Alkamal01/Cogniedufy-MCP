@@ -1,3 +1,7 @@
+// algorithms/fsrs_conformance_test.go
+//
+// Test suite.
+
 package algorithms
 
 import (
