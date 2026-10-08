@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# deploy/tenant-logical-backup.sh
+#
+# Tenant logical backup module.
+
 set -Eeuo pipefail
 
 : "${DATABASE_URL:?DATABASE_URL is required}"
