@@ -1,3 +1,7 @@
+// db/hobby_accounts.go
+//
+// Hobby accounts module.
+
 package db
 
 import (
