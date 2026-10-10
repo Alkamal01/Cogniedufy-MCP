@@ -10,6 +10,7 @@ import (
 	"time"
 )
 
+// approxEqual is an internal function.
 func approxEqual(a, b, tolerance float64) bool {
 	return math.Abs(a-b) < tolerance
 }
