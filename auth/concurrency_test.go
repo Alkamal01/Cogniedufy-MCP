@@ -1,3 +1,7 @@
+// auth/concurrency_test.go
+//
+// Test suite.
+
 package auth
 
 import (
