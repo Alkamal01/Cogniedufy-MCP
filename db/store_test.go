@@ -16,6 +16,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// testOAuthResource is an internal constant.
 const testOAuthResource = "https://test.example/mcp"
 
 func TestAuthCodeIsPersistedOnlyAsDigest(t *testing.T) {
