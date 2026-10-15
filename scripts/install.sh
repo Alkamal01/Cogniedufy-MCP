@@ -11,6 +11,7 @@ binary_name="tutor-mcp"
 install_dir="${TUTOR_MCP_INSTALL_DIR:-/usr/local/bin}"
 version="${TUTOR_MCP_VERSION:-latest}"
 
+# die - shell function.
 die() {
 	printf '%s\n' "error: $*" >&2
 	exit 1
