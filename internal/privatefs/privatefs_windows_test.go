@@ -1,3 +1,7 @@
+// internal/privatefs/privatefs_windows_test.go
+//
+// Test suite.
+
 package privatefs
 
 import (
