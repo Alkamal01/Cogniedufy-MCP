@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/check-vulnerabilities.sh
+#
+# Check vulnerabilities module.
+
 set -euo pipefail
 
 vuln_go_bin=${TUTOR_GO_BIN:-go}
