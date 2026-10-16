@@ -1,3 +1,7 @@
+// auth/accounts_test.go
+//
+// Test suite.
+
 package auth
 
 import (
