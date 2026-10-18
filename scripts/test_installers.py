@@ -1,3 +1,7 @@
+# scripts/test_installers.py
+#
+# Test suite.
+
 """Offline shell acceptance: platform, checksums, notices and legacy supplement."""
 import hashlib
 import io
