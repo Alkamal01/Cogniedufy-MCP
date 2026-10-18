@@ -1,3 +1,7 @@
+// memory/session_index.go
+//
+// Session index module.
+
 package memory
 
 import (
