@@ -1,3 +1,7 @@
+// db/async_job_attempt.go
+//
+// Async job attempt module.
+
 package db
 
 import (
