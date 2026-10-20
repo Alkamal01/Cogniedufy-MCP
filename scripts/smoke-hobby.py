@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/smoke-hobby.py
+#
+# Smoke hobby module.
+
 """Exercise an isolated hobby server through HTTP and its real OAuth/MCP boundary.
 
 Use only with disposable test accounts. The optional invitation file is the
