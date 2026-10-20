@@ -1,3 +1,7 @@
+// tools/domain_priority_test.go
+//
+// Test suite.
+
 package tools
 
 import (
