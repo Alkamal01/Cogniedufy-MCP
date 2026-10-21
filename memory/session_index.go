@@ -28,6 +28,7 @@ type SessionNarrativeIndex interface {
 	ListRecentSessionNarratives(context.Context, models.TenantScope, string, string, int) ([]NarrativeMetadata, error)
 }
 
+// narrativeTenantScopeKey is an internal type.
 type narrativeTenantScopeKey struct{}
 
 // WithNarrativeTenantScope transports a scope across the storage-independent
