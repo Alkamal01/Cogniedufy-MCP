@@ -1,3 +1,7 @@
+// mcp_http_test.go
+//
+// Test suite.
+
 package main
 
 import (
