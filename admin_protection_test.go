@@ -1,3 +1,7 @@
+// admin_protection_test.go
+//
+// Test suite.
+
 package main
 
 import (
