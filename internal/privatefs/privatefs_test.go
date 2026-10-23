@@ -13,6 +13,7 @@ import (
 	"time"
 )
 
+// TestPrivateProfileFilesAndLock is an exported function.
 func TestPrivateProfileFilesAndLock(t *testing.T) {
 	dir := filepath.Join(t.TempDir(), "private")
 	if err := PrepareDir(dir, true); err != nil {
