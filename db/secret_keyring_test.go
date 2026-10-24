@@ -1,3 +1,7 @@
+// db/secret_keyring_test.go
+//
+// Test suite.
+
 package db
 
 import (
