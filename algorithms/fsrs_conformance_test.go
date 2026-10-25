@@ -34,6 +34,7 @@ func TestFSRS5InitialStateReference(t *testing.T) {
 	}
 }
 
+// TestFSRS5DelayedReviewReference is an exported function.
 func TestFSRS5DelayedReviewReference(t *testing.T) {
 	now := time.Date(2026, 9, 6, 12, 0, 0, 0, time.UTC)
 	// This can be an existing card from the old implementation. Its memory
