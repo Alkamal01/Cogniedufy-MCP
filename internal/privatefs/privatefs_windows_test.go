@@ -11,6 +11,7 @@ import (
 	"testing"
 )
 
+// TestWindowsRejectsSharedACLAndProtectsInheritedFiles is an exported function.
 func TestWindowsRejectsSharedACLAndProtectsInheritedFiles(t *testing.T) {
 	dir := filepath.Join(t.TempDir(), "private")
 	if err := PrepareDir(dir, true); err != nil {
