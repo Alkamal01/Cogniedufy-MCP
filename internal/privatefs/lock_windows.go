@@ -1,3 +1,7 @@
+// internal/privatefs/lock_windows.go
+//
+// Lock windows module.
+
 package privatefs
 
 import (
