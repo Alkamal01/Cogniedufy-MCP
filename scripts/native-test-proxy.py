@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/native-test-proxy.py
+#
+# Native test proxy module.
+
 """Loopback-only TLS terminator for the disposable institution acceptance."""
 import argparse
 import http.client
