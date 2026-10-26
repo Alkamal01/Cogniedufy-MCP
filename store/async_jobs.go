@@ -1,3 +1,7 @@
+// store/async_jobs.go
+//
+// Async jobs module.
+
 package store
 
 import (
