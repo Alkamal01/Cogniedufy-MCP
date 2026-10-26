@@ -1,3 +1,7 @@
+// db/session_narrative_index_test.go
+//
+// Test suite.
+
 package db
 
 import (
