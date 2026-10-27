@@ -1,3 +1,7 @@
+// db/pedagogical_decisions_test.go
+//
+// Test suite.
+
 package db
 
 import (
