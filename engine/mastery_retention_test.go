@@ -11,6 +11,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestAssessMasteryStatusDelayedRecallUsesLastExposure is an exported function.
 func TestAssessMasteryStatusDelayedRecallUsesLastExposure(t *testing.T) {
 	now := time.Date(2026, 9, 6, 12, 0, 0, 0, time.UTC)
 	for _, tc := range []struct {
