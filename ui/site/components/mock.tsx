@@ -1,3 +1,9 @@
+/**
+ * ui/site/components/mock.tsx
+ *
+ * Mock module.
+ */
+
 import { Kbd, Meter, Wordmark } from './ui';
 
 function I({ d }: { d: string }) {
