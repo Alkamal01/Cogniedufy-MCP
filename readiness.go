@@ -1,3 +1,7 @@
+// readiness.go
+//
+// Readiness module.
+
 package main
 
 import (
