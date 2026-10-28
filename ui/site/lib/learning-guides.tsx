@@ -1,3 +1,9 @@
+/**
+ * ui/site/lib/learning-guides.tsx
+ *
+ * Learning guides module.
+ */
+
 import Link from 'next/link';
 import { CodeBlock } from '@/components/code-block';
 import type { Guide } from '@/lib/docs-types';
