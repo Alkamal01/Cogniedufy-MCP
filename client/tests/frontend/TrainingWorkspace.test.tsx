@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/TrainingWorkspace.test.tsx
+ *
+ * Test suite.
+ */
+
 import { render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { expect, it, vi } from 'vitest';
