@@ -18,6 +18,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// TestSchedulerNarrativeScopeKeepsExplicitTenantAndStrictLegacyAdapter is an exported function.
 func TestSchedulerNarrativeScopeKeepsExplicitTenantAndStrictLegacyAdapter(t *testing.T) {
 	t.Setenv("TUTOR_MCP_MEMORY_ENABLED", "true")
 	persistence, raw := newOLMTestStore(t)
