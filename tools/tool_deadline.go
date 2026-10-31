@@ -1,3 +1,7 @@
+// tools/tool_deadline.go
+//
+// Tool deadline module.
+
 package tools
 
 import (
