@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/setup.ts
+ *
+ * Setup module.
+ */
+
 import { cleanup } from '@testing-library/react';
 import { afterEach, beforeEach } from 'vitest';
 import { setInterfaceLanguage } from '../../src/i18n';
