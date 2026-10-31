@@ -6,6 +6,7 @@
 
 import { Kbd, Meter, Wordmark } from './ui';
 
+/** I - React component. */
 function I({ d }: { d: string }) {
   return <svg viewBox="0 0 16 16" aria-hidden="true"><path d={d} fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinejoin="round" strokeLinecap="round" /></svg>;
 }
