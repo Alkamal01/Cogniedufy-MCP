@@ -1,3 +1,9 @@
+/**
+ * ui/site/playwright.config.ts
+ *
+ * Playwright config module.
+ */
+
 import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
