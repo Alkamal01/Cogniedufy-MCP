@@ -1,3 +1,9 @@
+/**
+ * ui/site/next.config.ts
+ *
+ * Next config module.
+ */
+
 import type { NextConfig } from 'next';
 
 // Static export for plain file hosting: every route becomes <route>/index.html in out/.
