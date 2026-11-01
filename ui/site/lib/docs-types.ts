@@ -1,3 +1,9 @@
+/**
+ * ui/site/lib/docs-types.ts
+ *
+ * Docs types module.
+ */
+
 import type { ReactNode } from 'react';
 
 export type Guide = {
