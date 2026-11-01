@@ -1,3 +1,7 @@
+// memory_index_postgres_test.go
+//
+// Test suite.
+
 package main
 
 import (
