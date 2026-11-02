@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/TutorActivity.test.tsx
+ *
+ * Test suite.
+ */
+
 import { act, render, screen } from '@testing-library/react';
 import { afterEach, expect, it, vi } from 'vitest';
 import { TutorActivity } from '../../src/App';
