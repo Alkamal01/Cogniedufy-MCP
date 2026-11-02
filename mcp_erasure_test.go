@@ -1,3 +1,7 @@
+// mcp_erasure_test.go
+//
+// Test suite.
+
 package main
 
 import (
