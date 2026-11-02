@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/studyRequests.test.ts
+ *
+ * Test suite.
+ */
+
 import { describe, expect, it, vi } from 'vitest';
 import { parseSlashCommand, parseStudyRequest, reviewScope, selectStudyTraining, studyRequestText, visibleStudyText } from '../../src/studyRequests';
 import { client, initialState } from './clientFixture';
