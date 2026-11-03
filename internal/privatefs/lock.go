@@ -1,3 +1,7 @@
+// internal/privatefs/lock.go
+//
+// Lock module.
+
 package privatefs
 
 import (
