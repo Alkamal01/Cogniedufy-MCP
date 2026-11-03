@@ -1,3 +1,9 @@
+/**
+ * client/src/App.tsx
+ *
+ * App module.
+ */
+
 import { t, useTranslation, setInterfaceLanguage } from './i18n';
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
