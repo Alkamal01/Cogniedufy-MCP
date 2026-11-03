@@ -1,3 +1,7 @@
+// readiness_test.go
+//
+// Test suite.
+
 package main
 
 import (
