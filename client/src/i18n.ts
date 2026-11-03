@@ -1,3 +1,9 @@
+/**
+ * client/src/i18n.ts
+ *
+ * I18n module.
+ */
+
 import { useSyncExternalStore } from 'react';
 import { english } from './messages.en';
 
