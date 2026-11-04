@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/verify-client.sh
+#
+# Verify client module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 set -euo pipefail
