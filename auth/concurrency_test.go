@@ -11,6 +11,7 @@ import (
 	"testing"
 )
 
+// TestPrincipalConcurrencyLimiterBoundsGlobalAndPrincipalWork is an exported function.
 func TestPrincipalConcurrencyLimiterBoundsGlobalAndPrincipalWork(t *testing.T) {
 	limiter, err := NewPrincipalConcurrencyLimiter(3, 2)
 	if err != nil {
