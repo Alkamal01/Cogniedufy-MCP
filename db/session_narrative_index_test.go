@@ -22,6 +22,7 @@ import (
 	"github.com/jackc/pgx/v5/stdlib"
 )
 
+// countedSessionBackend is an internal type.
 type countedSessionBackend struct {
 	memory.NarrativeStore
 	index          memory.SessionNarrativeIndex
