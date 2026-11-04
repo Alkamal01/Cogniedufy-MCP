@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# client/scripts/test_collect_notices.py
+#
+# Test suite.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 
