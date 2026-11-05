@@ -1,3 +1,9 @@
+/**
+ * ui/site/app/not-found.tsx
+ *
+ * Not-found page for the route.
+ */
+
 import Link from 'next/link';
 import { Footer, Header } from '@/components/chrome';
 
