@@ -1,3 +1,9 @@
+/**
+ * client/src/ReviewPlanning.tsx
+ *
+ * Review planning module.
+ */
+
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ClientBridge } from './bridge';
 import { Icon } from './icons';
