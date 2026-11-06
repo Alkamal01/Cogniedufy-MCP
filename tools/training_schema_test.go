@@ -1,3 +1,7 @@
+// tools/training_schema_test.go
+//
+// Test suite.
+
 package tools
 
 import (
