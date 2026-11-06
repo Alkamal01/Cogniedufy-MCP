@@ -1,3 +1,7 @@
+// db/curriculum_reviews_test.go
+//
+// Test suite.
+
 package db
 
 import (
