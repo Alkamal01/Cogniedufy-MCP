@@ -1,3 +1,9 @@
+/**
+ * ui/site/components/chrome.tsx
+ *
+ * Chrome module.
+ */
+
 import Link from 'next/link';
 import { RELEASE, REPO, VERSION, Wordmark } from './ui';
 
