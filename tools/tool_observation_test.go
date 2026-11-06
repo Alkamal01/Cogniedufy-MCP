@@ -1,3 +1,7 @@
+// tools/tool_observation_test.go
+//
+// Test suite.
+
 package tools
 
 import (
