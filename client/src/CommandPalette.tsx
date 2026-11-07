@@ -1,3 +1,9 @@
+/**
+ * client/src/CommandPalette.tsx
+ *
+ * Command palette module.
+ */
+
 import { t } from './i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Icon } from './icons';
