@@ -1,3 +1,7 @@
+// tools/tenant_authorization_test.go
+//
+// Test suite.
+
 package tools
 
 import (
