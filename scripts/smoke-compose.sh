@@ -1,4 +1,8 @@
 #!/bin/sh
+# scripts/smoke-compose.sh
+#
+# Smoke compose module.
+
 # Disposable Compose acceptance; never uses the normal deployment project name.
 set -eu
 cd "$(dirname "$0")/.."
