@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/model.test.ts
+ *
+ * Test suite.
+ */
+
 import { describe, expect, it } from 'vitest';
 import { mergeToolActivity, permissionFromEvent, authoredFormationViews, availableFormationViews, formationViews } from '../../src/model';
 
