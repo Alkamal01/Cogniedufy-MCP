@@ -1,3 +1,7 @@
+// db/assessment_adjudication_test.go
+//
+// Test suite.
+
 package db
 
 import (
