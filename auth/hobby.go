@@ -1,3 +1,7 @@
+// auth/hobby.go
+//
+// Hobby module.
+
 package auth
 
 import (
