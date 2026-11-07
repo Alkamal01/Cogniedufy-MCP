@@ -1,3 +1,9 @@
+/**
+ * client/src/icons.tsx
+ *
+ * Icons module.
+ */
+
 type IconName = 'panel' | 'calendar' | 'edit' | 'stop' | 'share' | 'copy' | 'sun' | 'gear' | 'users' | 'search' | 'command' | 'book' | 'chat' | 'plug' | 'arrow' | 'check' | 'close' | 'refresh' | 'pause' | 'spark' | 'shield' | 'external' | 'clock' | 'plus' | 'chevron' | 'cards';
 
 const paths: Record<IconName, React.ReactNode> = {
