@@ -1,3 +1,9 @@
+/**
+ * ui/site/app/docs/[slug]/page.tsx
+ *
+ * Route page module.
+ */
+
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
