@@ -10,6 +10,7 @@ import (
 	"testing"
 )
 
+// TestSetDomainPriority_NoAuth is an exported function.
 func TestSetDomainPriority_NoAuth(t *testing.T) {
 	_, deps := setupToolsTest(t)
 	res := callTool(t, deps, registerSetDomainPriority, "", "set_domain_priority", map[string]any{
