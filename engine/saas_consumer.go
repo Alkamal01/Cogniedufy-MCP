@@ -16,6 +16,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// saasConsumerWorkers is an internal constant.
 const saasConsumerWorkers = 4
 const saasJobTimeout = 45 * time.Second // less than lease, including claim overhead
 
