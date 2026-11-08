@@ -17,6 +17,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// requireHobby is an internal function.
 func (s *Store) requireHobby(ctx context.Context) error {
 	var profile string
 	if s.dialect != DialectSQLite {
