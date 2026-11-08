@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/bridge.test.ts
+ *
+ * Test suite.
+ */
+
 import { clearMocks, mockIPC } from '@tauri-apps/api/mocks';
 import { emit } from '@tauri-apps/api/event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
