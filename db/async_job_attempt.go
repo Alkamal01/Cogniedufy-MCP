@@ -16,6 +16,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// _ is an internal variable.
 var _ storeport.AsyncJobAttemptStore = (*Store)(nil)
 
 // FinalizeAsyncJobAttempt owns both durable transitions. A stale attempt cannot
