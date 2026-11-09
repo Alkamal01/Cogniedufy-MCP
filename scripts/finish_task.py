@@ -23,6 +23,7 @@ import time
 from urllib.parse import urlparse
 
 
+# FinishError - class.
 class FinishError(Exception):
     pass
 
