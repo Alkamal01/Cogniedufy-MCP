@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# client/tests/windows/setup-wsl-runtime.sh
+#
+# Setup wsl runtime module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 
