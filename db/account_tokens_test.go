@@ -1,3 +1,7 @@
+// db/account_tokens_test.go
+//
+// Test suite.
+
 package db
 
 import (
