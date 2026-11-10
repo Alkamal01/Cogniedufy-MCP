@@ -7,6 +7,7 @@
 import { useSyncExternalStore } from 'react';
 import { english } from './messages.en';
 
+/** Language - type alias. */
 export type Language = 'fr' | 'en';
 let language: Language = 'fr';
 const subscribers = new Set<() => void>();
