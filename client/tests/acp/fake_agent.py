@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# client/tests/acp/fake_agent.py
+#
+# Fake agent module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 """Protocol fixture: independent process, genuine bidirectional stdio JSON-RPC."""
