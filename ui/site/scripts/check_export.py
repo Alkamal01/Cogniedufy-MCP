@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# ui/site/scripts/check_export.py
+#
+# Check export module.
+
 """Validate the generated public site, routes, fragments and bundled assets."""
 from html.parser import HTMLParser
 import json
