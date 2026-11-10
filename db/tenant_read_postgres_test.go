@@ -1,3 +1,7 @@
+// db/tenant_read_postgres_test.go
+//
+// Test suite.
+
 package db
 
 import (
