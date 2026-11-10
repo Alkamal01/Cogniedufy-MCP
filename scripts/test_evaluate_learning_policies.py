@@ -8,6 +8,7 @@ import unittest
 from evaluate_learning_policies import InvalidStudy, analyze, assignments, assigned_arm, load_json
 
 
+# PolicyEvaluationTest - class.
 class PolicyEvaluationTest(unittest.TestCase):
     def setUp(self):
         self.protocol = {"version": 1, "experiment_id": "test-study", "assignment_salt": "x"*32,
