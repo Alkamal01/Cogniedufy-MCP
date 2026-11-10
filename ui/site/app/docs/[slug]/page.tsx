@@ -15,6 +15,7 @@ import { learningGuides } from '@/lib/learning-guides';
 const guides = [...installationGuides, ...learningGuides];
 export const dynamicParams = false;
 
+/** generateStaticParams - function. */
 export function generateStaticParams() {
   return guides.map(guide => ({ slug: guide.slug }));
 }
