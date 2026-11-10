@@ -1,3 +1,9 @@
+/**
+ * ui/site/tests/releases.test.mjs
+ *
+ * Test suite.
+ */
+
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { GITHUB_REPO, parseLatestRelease, releaseSnapshot, withLatestClient } from '../lib/releases.ts';
