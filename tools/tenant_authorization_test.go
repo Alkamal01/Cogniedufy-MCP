@@ -14,6 +14,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestTenantToolRechecksAuthorizationAfterAuthentication is an exported function.
 func TestTenantToolRechecksAuthorizationAfterAuthentication(t *testing.T) {
 	for _, name := range []string{"get_pending_alerts", "update_learner_profile"} {
 		for _, status := range []string{models.MembershipStatusRevoked, models.MembershipStatusSuspended, models.MembershipStatusActive} {
