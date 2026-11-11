@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# deploy/tenant-logical-restore-exercise.sh
+#
+# Tenant logical restore exercise module.
+
 set -Eeuo pipefail
 
 : "${SOURCE_DATABASE_URL:?SOURCE_DATABASE_URL is required}"
