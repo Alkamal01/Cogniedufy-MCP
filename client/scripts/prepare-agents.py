@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# client/scripts/prepare-agents.py
+#
+# Prepare agents module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 """Build the self-contained Windows x64 ACP resources from immutable inputs.
