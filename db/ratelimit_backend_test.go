@@ -61,6 +61,7 @@ func TestRateLimitBackendTokenBucket(t *testing.T) {
 	}
 }
 
+// TestRateLimitBackendConcurrentFirstKeyHonorsBurst is an exported function.
 func TestRateLimitBackendConcurrentFirstKeyHonorsBurst(t *testing.T) {
 	store := setupTestDB(t)
 	backend := NewRateLimitBackend(store)
