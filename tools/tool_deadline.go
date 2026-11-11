@@ -12,6 +12,7 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 
+// errToolCallDeadline is an internal variable.
 var errToolCallDeadline = errors.New("MCP tool call deadline exceeded")
 
 // ToolCallDeadlineMiddleware bounds cooperative tool execution. A handler that
