@@ -17,6 +17,7 @@ parser.add_argument("--key", required=True)
 args = parser.parse_args()
 
 
+# Proxy - class.
 class Proxy(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         self.forward()
