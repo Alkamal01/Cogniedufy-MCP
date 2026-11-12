@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/clientFixture.ts
+ *
+ * Client fixture module.
+ */
+
 import { vi } from 'vitest';
 import type { ClientBridge } from '../../src/bridge';
 import type { AgentTarget, Conversation, Intent, JsonRecord, Snapshot } from '../../src/types';
