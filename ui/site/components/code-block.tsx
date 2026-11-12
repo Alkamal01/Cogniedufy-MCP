@@ -1,3 +1,9 @@
+/**
+ * ui/site/components/code-block.tsx
+ *
+ * Code block module.
+ */
+
 'use client';
 
 import { useState } from 'react';
