@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/measure-pedagogical-context.py
+#
+# Measure pedagogical context module.
+
 """Measure the real MCP server on disposable data, without calling a model.
 
 This qualifies server overhead and the assessment protocol, not provider
