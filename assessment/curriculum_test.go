@@ -1,3 +1,7 @@
+// assessment/curriculum_test.go
+//
+// Test suite.
+
 package assessment
 
 import (
