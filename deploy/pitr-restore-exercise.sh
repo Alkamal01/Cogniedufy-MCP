@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# deploy/pitr-restore-exercise.sh
+#
+# Pitr restore exercise module.
+
 set -Eeuo pipefail
 
 : "${ALLOW_DESTRUCTIVE_PITR_EXERCISE:?set ALLOW_DESTRUCTIVE_PITR_EXERCISE=yes}"
