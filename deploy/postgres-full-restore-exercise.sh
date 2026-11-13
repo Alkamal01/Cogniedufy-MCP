@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# deploy/postgres-full-restore-exercise.sh
+#
+# Postgres full restore exercise module.
+
 set -Eeuo pipefail
 
 : "${SOURCE_DATABASE_URL:?SOURCE_DATABASE_URL is required}"
