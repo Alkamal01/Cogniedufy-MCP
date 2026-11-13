@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'out'
 ORIGIN = 'https://tutor-mcp.dev'
 
+# Page - class.
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
