@@ -1,3 +1,7 @@
+// mcp_tool_policy_test.go
+//
+// Test suite.
+
 package main
 
 import (
