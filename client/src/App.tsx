@@ -47,6 +47,7 @@ import type { AgentConnection, AgentTarget, Conversation, ConversationContext, P
 import { acceptTurnEvent, eventForTurn, turnLimitFollowUp, turnLimitFromEvent, turnLimitFromResult, turnLockReason } from './turnEvents';
 import type { TurnLimit, TurnSessionState } from './turnEvents';
 
+/** Page - type alias. */
 type Page = 'conversation' | 'formations' | 'planning' | 'account' | 'settings' | 'agents' | 'institution' | 'members' | 'ergonomics';
 const labels: Record<Page, string> = { conversation: 'Conversation', formations: 'Formations', planning: 'Planning', account: 'Mon compte', settings: 'Paramètres', agents: 'Connexion et outils', institution: 'Institution', members: 'Membres', ergonomics: 'Ergonomie' };
 const settingsPages: Page[] = ['settings', 'agents', 'institution', 'members', 'ergonomics'];
