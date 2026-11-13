@@ -1,3 +1,7 @@
+// mcp_instructions_test.go
+//
+// Test suite.
+
 package main
 
 import (
