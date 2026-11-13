@@ -14,6 +14,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestEnqueueClaimedWebhookPayloadOncePerDayConcurrentSingleWinner is an exported function.
 func TestEnqueueClaimedWebhookPayloadOncePerDayConcurrentSingleWinner(t *testing.T) {
 	store := setupTestDB(t)
 	ctx := context.Background()
