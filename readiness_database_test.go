@@ -14,6 +14,7 @@ import (
 	"tutor-mcp/db"
 )
 
+// TestReadinessDetectsDatabaseAndLedgerFailuresAfterCachedSuccess is an exported function.
 func TestReadinessDetectsDatabaseAndLedgerFailuresAfterCachedSuccess(t *testing.T) {
 	database, err := db.OpenDB(filepath.Join(t.TempDir(), "readiness.db"))
 	if err != nil {
