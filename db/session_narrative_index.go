@@ -1,3 +1,7 @@
+// db/session_narrative_index.go
+//
+// Session narrative index module.
+
 package db
 
 import (
