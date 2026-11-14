@@ -28,6 +28,7 @@ type profileKeys struct {
 	SigningSeed string `json:"signing_seed,omitempty"`
 }
 
+// profileDataDir is an internal function.
 func profileDataDir(profile, override string) (string, error) {
 	if override != "" {
 		return filepath.Abs(override)
