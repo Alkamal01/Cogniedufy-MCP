@@ -1,3 +1,7 @@
+# scripts/test_platform_policy.py
+#
+# Test suite.
+
 """Keep distributed platforms, CI and publication gates in the same scope."""
 import json
 from pathlib import Path
