@@ -29,6 +29,7 @@ AGENTS = {
     "claude": {"label": "Claude", "package": "@agentclientprotocol/claude-agent-acp", "version": "0.95.0"},
 }
 
+# sha - function.
 def sha(path):
     with path.open('rb') as source:
         return hashlib.file_digest(source, 'sha256').hexdigest()
