@@ -10,6 +10,7 @@ import { describe, expect, it } from 'vitest';
 import App from '../../src/App';
 import { client, conversation, initialState } from './clientFixture';
 
+/** ready - function. */
 async function ready(api: ReturnType<typeof client>['api']) {
   render(<App api={api} />);
   await screen.findByRole('heading', { name: 'Qu’avez-vous envie d’apprendre ?' });
