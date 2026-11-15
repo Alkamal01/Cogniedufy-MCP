@@ -7,6 +7,7 @@
 import Link from 'next/link';
 import { RELEASE, REPO, VERSION, Wordmark } from './ui';
 
+/** Page - type alias. */
 type Page = 'home' | 'docs' | 'guide' | 'download';
 const navigation: { href: string; label: string; page?: Page }[] = [
   { href: '/', label: 'Product', page: 'home' },
