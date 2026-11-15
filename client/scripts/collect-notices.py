@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# client/scripts/collect-notices.py
+#
+# Collect notices module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 """Preserve original distribution notices for the Windows Tutor client.
