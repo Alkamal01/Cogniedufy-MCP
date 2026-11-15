@@ -1,3 +1,9 @@
+/**
+ * client/src/responseTiming.tsx
+ *
+ * Response timing module.
+ */
+
 import { useEffect, useRef } from 'react';
 
 export interface PendingResponseRender {
