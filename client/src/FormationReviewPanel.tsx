@@ -1,3 +1,9 @@
+/**
+ * client/src/FormationReviewPanel.tsx
+ *
+ * Formation review panel module.
+ */
+
 import { t } from './i18n';
 import { LoadingState } from './LoadState';
 import { useEffect, useRef, useState } from 'react';
