@@ -1,3 +1,9 @@
+/**
+ * client/src/StudyComposer.tsx
+ *
+ * Study composer module.
+ */
+
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { Icon } from './icons';
 import { t } from './i18n';
