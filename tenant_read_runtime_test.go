@@ -14,6 +14,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// TestProfileStoreConfiguresIndependentReaders is an exported function.
 func TestProfileStoreConfiguresIndependentReaders(t *testing.T) {
 	for _, profile := range []string{"local", "hobby"} {
 		t.Run(profile, func(t *testing.T) {
