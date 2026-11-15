@@ -1,3 +1,7 @@
+// algorithms/kst_test.go
+//
+// Test suite.
+
 package algorithms
 
 import "testing"
