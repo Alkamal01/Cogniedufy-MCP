@@ -15,6 +15,7 @@ import {t,setInterfaceLanguage} from '../../src/i18n';
 import type {InstitutionOverview} from '../../src/types';
 
 const institution:InstitutionOverview={institution:{id:'tenant-1',name:'Pilot'},membership:{id:'member-1',roles:['owner'],status:'active'},capabilities:{manage_members:true,transfer_ownership:true,request_erasure:true,last_owner:false},personal_learning:true,erasure_requests:[]};
+/** settings - function. */
 async function settings(api:ReturnType<typeof client>['api']){render(<App api={api}/>);await screen.findByRole('heading',{name:'Qu’avez-vous envie d’apprendre ?'});await userEvent.click(screen.getByRole('button',{name:'Paramètres'}));}
 
 describe('Compte et paramètres persistants',()=>{
