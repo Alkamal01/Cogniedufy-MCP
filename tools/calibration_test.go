@@ -1,3 +1,7 @@
+// tools/calibration_test.go
+//
+// Test suite.
+
 package tools
 
 import (
