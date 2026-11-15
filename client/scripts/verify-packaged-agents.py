@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# client/scripts/verify-packaged-agents.py
+#
+# Verify packaged agents module.
+
 # Copyright (c) 2026 Arnaud Guiovanna
 # SPDX-License-Identifier: MIT
 """Real ACP initialize of both installed agents, with no external Node on PATH."""
