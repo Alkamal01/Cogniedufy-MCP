@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# scripts/smoke-institution.sh
+#
+# Smoke institution module.
+
 # Disposable real Rust client -> HTTPS -> Go institution acceptance.
 # PostgreSQL verify-full TLS, separate least-privilege API/worker processes,
 # operator bootstrap by public key, encrypted backup, recovery, authoring,
