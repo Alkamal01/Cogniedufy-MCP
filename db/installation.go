@@ -1,3 +1,7 @@
+// db/installation.go
+//
+// Installation module.
+
 package db
 
 import (
