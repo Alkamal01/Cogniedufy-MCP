@@ -14,6 +14,7 @@ if [[ -z ${TUTOR_GO_BIN:-} && -x /snap/go/current/bin/go ]]; then
 fi
 task_git_dir=$(git rev-parse --absolute-git-dir)
 task_tmpdir=$(mktemp -d "$task_git_dir/task-validation.XXXXXX")
+# cleanup_task_tmp - shell function.
 cleanup_task_tmp() {
     rmdir "$task_tmpdir" 2>/dev/null || printf 'Temporary build files retained for inspection: %s\n' "$task_tmpdir" >&2
 }
