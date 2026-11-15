@@ -14,6 +14,7 @@ import (
 	"testing"
 )
 
+// TestCIMDRedirectBudgetAndAuthMethodIntersection is an exported function.
 func TestCIMDRedirectBudgetAndAuthMethodIntersection(t *testing.T) {
 	s, _ := newTestServer(t)
 	const clientID = "https://chatgpt.example/oauth/client-metadata.json"
