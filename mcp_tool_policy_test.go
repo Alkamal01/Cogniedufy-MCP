@@ -17,6 +17,7 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 
+// tutorPolicyTransport is an internal type.
 type tutorPolicyTransport struct {
 	base   http.RoundTripper
 	policy string
