@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/third_party_notices.py
+#
+# Third party notices module.
+
 """Preserve the actual build's third-party licence texts and source notices.
 
 The inventory comes from the binary's Go build information and its matching
