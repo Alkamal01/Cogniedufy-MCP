@@ -1,3 +1,9 @@
+/**
+ * client/src/reviewPlanningModel.ts
+ *
+ * Review planning model module.
+ */
+
 import type { ClientBridge } from './bridge';
 import type { Training, TrainingPage } from './types';
 
