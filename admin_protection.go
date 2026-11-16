@@ -1,3 +1,7 @@
+// admin_protection.go
+//
+// Admin protection module.
+
 package main
 
 import (
