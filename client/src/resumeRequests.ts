@@ -1,3 +1,9 @@
+/**
+ * client/src/resumeRequests.ts
+ *
+ * Resume requests module.
+ */
+
 import { t } from './i18n';
 import { learningProtocolFences } from './learningActivityModel';
 
