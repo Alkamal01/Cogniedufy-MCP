@@ -1,3 +1,9 @@
+/**
+ * client/src/Connections.tsx
+ *
+ * Connections module.
+ */
+
 import { t } from './i18n';
 import { useEffect, useRef, useState } from 'react';
 import { IdentityPanel } from './IdentityPanel';
