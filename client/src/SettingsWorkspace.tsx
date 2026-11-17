@@ -1,3 +1,9 @@
+/**
+ * client/src/SettingsWorkspace.tsx
+ *
+ * Settings workspace module.
+ */
+
 import { useEffect, useRef, useState } from 'react';
 import type { KeyboardEvent, ReactNode } from 'react';
 import type { ClientBridge } from './bridge';
