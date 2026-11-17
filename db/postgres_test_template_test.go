@@ -1,3 +1,7 @@
+// db/postgres_test_template_test.go
+//
+// Test suite.
+
 package db
 
 import (
