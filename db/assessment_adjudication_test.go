@@ -26,6 +26,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// adjudicatorForTest is an internal function.
 func adjudicatorForTest(t *testing.T, s *Store, tenantID string) (*AssessmentAdjudicator, func(*models.AssessmentReview, string, string, int) string) {
 	t.Helper()
 	public, private, err := ed25519.GenerateKey(rand.Reader)
