@@ -28,6 +28,7 @@ fi
 work="$(mktemp -d /var/tmp/tutor-institution-smoke.XXXXXX)"
 chmod 755 "$work"
 pg_user="$(id -un)"
+# as_pg - shell function.
 as_pg() { "$@"; }
 if [[ "$(id -u)" -eq 0 ]]; then
     # PostgreSQL refuses to run as root.
