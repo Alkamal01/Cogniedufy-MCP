@@ -1,3 +1,7 @@
+// db/tenant_read.go
+//
+// Tenant read module.
+
 package db
 
 import (
