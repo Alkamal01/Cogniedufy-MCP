@@ -13,6 +13,7 @@ import (
 	"time"
 )
 
+// encodedSecretKey is an internal function.
 func encodedSecretKey(fill byte) string {
 	return base64.StdEncoding.EncodeToString(bytes.Repeat([]byte{fill}, 32))
 }
