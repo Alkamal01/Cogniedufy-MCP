@@ -6,6 +6,7 @@
 
 import type { ReactNode } from 'react';
 
+/** Guide - type alias. */
 export type Guide = {
   slug: string;
   title: string;
