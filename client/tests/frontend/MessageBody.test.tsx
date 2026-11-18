@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/MessageBody.test.tsx
+ *
+ * Test suite.
+ */
+
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { expect, it, vi } from 'vitest';
