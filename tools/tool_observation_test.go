@@ -29,6 +29,7 @@ import (
 	"go.opentelemetry.io/otel/sdk/metric/metricdata"
 )
 
+// TestToolObservationLogsBoundedMetadataWithoutPayload is an exported function.
 func TestToolObservationLogsBoundedMetadataWithoutPayload(t *testing.T) {
 	var output bytes.Buffer
 	logger := slog.New(slog.NewJSONHandler(&output, nil))
