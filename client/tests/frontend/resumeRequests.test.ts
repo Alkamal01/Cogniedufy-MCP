@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/resumeRequests.test.ts
+ *
+ * Test suite.
+ */
+
 import { describe, expect, it } from 'vitest';
 import { parseResumeRequest, resumeRequestText } from '../../src/resumeRequests';
 import { parseLearningContent } from '../../src/learningActivityModel';
