@@ -16,6 +16,7 @@ import (
 	"time"
 )
 
+// controlledReadinessPinger is an internal type.
 type controlledReadinessPinger struct {
 	pings    atomic.Int32
 	verifies atomic.Int32
