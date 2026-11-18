@@ -1,3 +1,7 @@
+// db/migrations_test.go
+//
+// Test suite.
+
 package db
 
 import (
