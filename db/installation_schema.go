@@ -1,3 +1,7 @@
+// db/installation_schema.go
+//
+// Installation schema module.
+
 package db
 
 // Email columns in the historical schema are NOT NULL and learners.email is
