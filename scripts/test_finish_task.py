@@ -22,6 +22,7 @@ from finish_task import FinishError, Publisher, github_repository, main
 SCRIPT = Path(__file__).with_name("finish_task.py").resolve()
 
 
+# TaskPublicationTests - class.
 class TaskPublicationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory(prefix="task-publish-test-")
