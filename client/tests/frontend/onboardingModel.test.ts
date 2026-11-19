@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/onboardingModel.test.ts
+ *
+ * Test suite.
+ */
+
 import { describe, expect, it } from 'vitest';
 import { awaitingAuthorization, legacySetupComplete, normalizeTutorUrl, onboardingStep, tutorUrlErrors } from '../../src/onboardingModel';
 import type { Snapshot } from '../../src/types';
