@@ -1,3 +1,7 @@
+# scripts/test_third_party_notices.py
+#
+# Test suite.
+
 """Offline acceptance for exact source notices and distribution contents."""
 import hashlib
 import io
