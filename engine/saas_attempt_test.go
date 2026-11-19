@@ -18,6 +18,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// acceptedDeadlineBody is an internal type.
 type acceptedDeadlineBody struct {
 	ctx           context.Context
 	reads, closed atomic.Int32
