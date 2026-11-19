@@ -29,6 +29,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// saasConsumerDBTemplate is an internal variable.
 var saasConsumerDBTemplate struct {
 	sync.Once
 	data []byte
