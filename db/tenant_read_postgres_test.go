@@ -17,6 +17,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// TestTenantReadPostgresReadOnlyRLSAndPoolReset is an exported function.
 func TestTenantReadPostgresReadOnlyRLSAndPoolReset(t *testing.T) {
 	if os.Getenv("TUTOR_TEST_PG_DSN") == "" {
 		t.Skip("TUTOR_TEST_PG_DSN not configured")
