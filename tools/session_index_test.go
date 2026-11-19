@@ -1,3 +1,7 @@
+// tools/session_index_test.go
+//
+// Test suite.
+
 package tools
 
 import (
