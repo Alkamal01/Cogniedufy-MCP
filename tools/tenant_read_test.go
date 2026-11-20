@@ -1,3 +1,7 @@
+// tools/tenant_read_test.go
+//
+// Test suite.
+
 package tools
 
 import (
