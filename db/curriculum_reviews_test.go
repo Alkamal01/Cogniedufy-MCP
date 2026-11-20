@@ -20,6 +20,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// curriculumFindingsForTest is an internal function.
 func curriculumFindingsForTest(t *testing.T, snapshot *models.CurriculumSnapshot) string {
 	t.Helper()
 	raw, err := json.Marshal([]models.CurriculumFinding{{ConceptID: snapshot.Concepts[0].ID, Aspect: "definition", Judgment: "needs_revision", Rationale: "Clarify the observable competency and assess its prerequisites."}})
