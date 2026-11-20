@@ -1,3 +1,9 @@
+/**
+ * ui/site/lib/installation-guides.tsx
+ *
+ * Installation guides module.
+ */
+
 import { CodeBlock } from '@/components/code-block';
 import { CLIENT_DOWNLOAD, CLIENT_VERSION, REPO, VERSION } from '@/components/ui';
 import type { Guide } from '@/lib/docs-types';
