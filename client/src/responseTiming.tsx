@@ -6,6 +6,7 @@
 
 import { useEffect, useRef } from 'react';
 
+/** PendingResponseRender - interface. */
 export interface PendingResponseRender {
   conversationId: string;
   assistantMessageId: string;
