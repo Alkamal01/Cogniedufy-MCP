@@ -1,3 +1,9 @@
+/**
+ * ui/site/lib/releases.ts
+ *
+ * Releases module.
+ */
+
 import snapshot from './release-data.json' with { type: 'json' };
 
 export const GITHUB_REPO = 'https://github.com/ArnaudGuiovanna/tutor-mcp';
