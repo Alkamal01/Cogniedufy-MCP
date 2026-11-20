@@ -12,6 +12,7 @@ import (
 	"testing"
 )
 
+// TestTrainingReadSchemasExcludeProgrammeEditingPayload is an exported function.
 func TestTrainingReadSchemasExcludeProgrammeEditingPayload(t *testing.T) {
 	_, deps := setupToolsTest(t)
 	for _, name := range []string{"get_conversation_context", "get_training", "list_training_library", "get_training_policy", "get_training_groups", "find_training_members"} {
