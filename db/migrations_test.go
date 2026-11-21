@@ -153,6 +153,7 @@ func TestMigrate_Idempotent(t *testing.T) {
 	}
 }
 
+// TestVerifySQLiteSchemaCurrentIsReadOnlyAndFailsClosed is an exported function.
 func TestVerifySQLiteSchemaCurrentIsReadOnlyAndFailsClosed(t *testing.T) {
 	n := testDBCounter.Add(1)
 	dsn := fmt.Sprintf("file:verify_schema_%d?mode=memory&cache=shared", n+40000)
