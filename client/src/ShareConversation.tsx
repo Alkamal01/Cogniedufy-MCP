@@ -29,6 +29,7 @@ export function conversationMarkdown(conversation:Conversation):string {
   }).join('\n\n')+'\n';
 }
 
+/** saveConversationExport - function. */
 export async function saveConversationExport(content:string) {
   if(isTauri()) {await invoke('export_conversation',{content});return;}
   const url=URL.createObjectURL(new Blob([content],{type:'text/markdown;charset=utf-8'}));
