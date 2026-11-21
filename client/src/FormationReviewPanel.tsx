@@ -12,6 +12,7 @@ import type { FormationReview, FormationVersion } from './types';
 import { errorMessage, statusLabel } from './model';
 import { MessageBody } from './MessageBody';
 
+/** FormationReviewPanel - React component. */
 export function FormationReviewPanel({ formationId, api, canPublish, busy, onClose, onDiscuss, onPublish, onClone }: { formationId: string; api: ClientBridge; canPublish: boolean; busy: boolean; onClose: () => void; onDiscuss: (review: FormationReview) => void; onPublish: (versionId: string, key: string) => Promise<boolean>; onClone: (versionId: string, key: string) => Promise<FormationVersion | undefined> }) {
   const [versions, setVersions] = useState<FormationVersion[]>([]);
   const [versionId, setVersionId] = useState('');
