@@ -12,6 +12,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// hobbyAccountStore is an internal type.
 type hobbyAccountStore interface {
 	GetUserByLoginName(context.Context, string) (*models.User, error)
 	HobbyLinkValid(context.Context, string, string) bool
