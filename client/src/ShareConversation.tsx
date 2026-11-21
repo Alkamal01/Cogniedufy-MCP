@@ -1,3 +1,9 @@
+/**
+ * client/src/ShareConversation.tsx
+ *
+ * Share conversation module.
+ */
+
 import { useEffect, useRef, useState } from 'react';
 import { invoke, isTauri } from '@tauri-apps/api/core';
 import type { Conversation } from './types';
