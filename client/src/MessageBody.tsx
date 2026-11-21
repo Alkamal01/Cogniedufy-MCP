@@ -1,3 +1,9 @@
+/**
+ * client/src/MessageBody.tsx
+ *
+ * Message body module.
+ */
+
 import { t } from './i18n';
 import { Children, isValidElement, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
