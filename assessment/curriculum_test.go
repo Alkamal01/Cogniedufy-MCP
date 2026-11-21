@@ -11,6 +11,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestCurriculumFindingsRequireExplicitCoverage is an exported function.
 func TestCurriculumFindingsRequireExplicitCoverage(t *testing.T) {
 	snapshot := &models.CurriculumSnapshot{Concepts: []models.CurriculumConcept{
 		{ID: "id-a", Key: "a", Status: models.CurriculumConceptActive}, {ID: "id-b", Key: "b", Status: models.CurriculumConceptActive}}, Graph: models.KnowledgeSpace{Prerequisites: map[string][]string{"b": {"a"}}}}
