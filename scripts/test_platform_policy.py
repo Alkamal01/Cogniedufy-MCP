@@ -15,6 +15,7 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parent.parent
 
 
+# PlatformPolicyTests - class.
 class PlatformPolicyTests(unittest.TestCase):
     def test_packaging_rejects_stale_assets_without_deleting_them(self):
         packager = runpy.run_path(str(ROOT / 'scripts/package-release.py'))
