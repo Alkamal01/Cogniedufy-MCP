@@ -1,3 +1,7 @@
+// engine/mastery_status_test.go
+//
+// Test suite.
+
 package engine
 
 import (
