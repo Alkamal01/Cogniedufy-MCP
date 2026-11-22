@@ -22,6 +22,7 @@ import time
 from urllib.parse import urlencode, urlsplit, parse_qs
 
 
+# main - function.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--base-url', required=True)
