@@ -1,3 +1,9 @@
+/**
+ * client/src/AccountMenu.tsx
+ *
+ * Account menu module.
+ */
+
 import { t } from './i18n';
 import { useEffect, useState } from 'react';
 import type { ClientBridge } from './bridge';
