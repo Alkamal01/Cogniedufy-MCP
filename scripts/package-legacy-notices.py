@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/package-legacy-notices.py
+#
+# Package legacy notices module.
+
 """Prepare supplemental notices for unchanged, checksum-verified release binaries.
 
 Nothing is uploaded. Use a clean export of the release's source commit and its
