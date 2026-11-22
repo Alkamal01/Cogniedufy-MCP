@@ -1,3 +1,9 @@
+/**
+ * ui/site/tests/site.spec.ts
+ *
+ * Test suite.
+ */
+
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
