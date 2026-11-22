@@ -15,6 +15,7 @@ import (
 	"golang.org/x/sys/windows"
 )
 
+// privateDescriptor is an internal function.
 func privateDescriptor(directory bool) (*windows.SECURITY_DESCRIPTOR, error) {
 	user, err := windows.GetCurrentProcessToken().GetTokenUser()
 	if err != nil {
