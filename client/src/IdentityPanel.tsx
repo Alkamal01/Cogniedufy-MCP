@@ -1,3 +1,9 @@
+/**
+ * client/src/IdentityPanel.tsx
+ *
+ * Identity panel module.
+ */
+
 import { t } from './i18n';
 import { useId, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
