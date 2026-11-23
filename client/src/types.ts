@@ -1,3 +1,9 @@
+/**
+ * client/src/types.ts
+ *
+ * Shared type definitions.
+ */
+
 export interface AgentTarget {
   id: string;
   label: string;
