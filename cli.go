@@ -11,6 +11,7 @@ import (
 	"time"
 )
 
+// commandOptions is an internal type.
 type commandOptions struct {
 	Local           bool
 	Profile         string
