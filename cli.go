@@ -1,3 +1,7 @@
+// cli.go
+//
+// Cli module.
+
 package main
 
 import (
