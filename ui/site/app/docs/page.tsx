@@ -28,6 +28,7 @@ const guides = [
   { href: '/docs/troubleshooting/', title: 'Troubleshooting', text: 'Work through connection, identity, permission and installation problems.', audience: 'Find a next step' },
 ];
 
+/** Documentation - React component. */
 export default function Documentation() {
   return <>
     <Header current="docs" />
