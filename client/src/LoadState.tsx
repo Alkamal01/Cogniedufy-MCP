@@ -1,3 +1,9 @@
+/**
+ * client/src/LoadState.tsx
+ *
+ * Load state module.
+ */
+
 import { Icon } from './icons';
 import { t } from './i18n';
 
