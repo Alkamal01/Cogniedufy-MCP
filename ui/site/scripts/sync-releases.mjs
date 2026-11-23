@@ -1,3 +1,9 @@
+/**
+ * ui/site/scripts/sync-releases.mjs
+ *
+ * Sync releases module.
+ */
+
 import { writeFile } from 'node:fs/promises';
 import { fetchReleaseInfo } from '../lib/releases.ts';
 
