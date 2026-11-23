@@ -1,3 +1,7 @@
+// tools/tool_observation.go
+//
+// Tool observation module.
+
 package tools
 
 import (
