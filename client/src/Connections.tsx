@@ -11,6 +11,7 @@ import { Icon } from './icons';
 import type { ClientBridge } from './bridge';
 import type { Settings, AgentTarget, Snapshot, AgentConnection, Institution } from './types';
 
+/** ConnectionsProps - interface. */
 interface ConnectionsProps {
   section: 'account' | 'agents' | 'institution'; settings: Settings; targets: AgentTarget[]; connected: boolean; connecting?: boolean; agentStatus?: Snapshot['agentStatus']; tutorStatus: Snapshot['tutorStatus']; connection: AgentConnection | null; identity: Snapshot['identity']; api: ClientBridge; onIdentityAction: (label: string, action: () => Promise<unknown>) => Promise<boolean>; busy: boolean;
   /** Set while a model turn runs: connection changes are refused natively, so the controls explain why they are disabled. */
