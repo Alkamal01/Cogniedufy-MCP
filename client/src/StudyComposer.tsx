@@ -19,6 +19,7 @@ const modes = [
   {command: '/flashcards', label: 'Flashcards', description: 'Retrouver une réponse, retourner la carte, s’autoévaluer.'},
 ];
 
+/** ExerciseComposer - interface. */
 export interface ExerciseComposer { target:'answer'|'question'; onTarget:(target:'answer'|'question')=>void; onHint:()=>void; hintDisabled?:boolean }
 
 export function StudyComposer({draft,onChange,disabled,canSend,sendBlockedReason='',pending,onSend,onCancel,home=false,trainingName,trainings=[],onChooseTraining,onOpenLibrary,menuRequest=0,mode,attachments=[],onAttachments,exercise}: {
