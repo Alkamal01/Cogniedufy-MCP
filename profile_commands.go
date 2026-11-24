@@ -1,3 +1,7 @@
+// profile_commands.go
+//
+// Profile commands module.
+
 package main
 
 import (
