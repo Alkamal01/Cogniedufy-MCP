@@ -8,6 +8,7 @@ import { t } from './i18n';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Icon } from './icons';
 
+/** Command - interface. */
 export interface Command { id: string; group: string; label: string; hint?: string; icon?: 'chat' | 'book' | 'users' | 'gear' | 'shield' | 'plus' | 'sun' | 'plug' | 'clock'; disabled?: boolean; run: () => void }
 
 // Accent-insensitive matching so « Paramètres » answers to "parametres".
