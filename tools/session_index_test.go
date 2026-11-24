@@ -13,6 +13,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestSessionIndexDegradationIsVisibleThroughMCPAndRecovers is an exported function.
 func TestSessionIndexDegradationIsVisibleThroughMCPAndRecovers(t *testing.T) {
 	t.Setenv("TUTOR_MCP_MEMORY_ENABLED", "true")
 	persistence, deps := setupToolsTest(t)
