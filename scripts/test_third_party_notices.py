@@ -20,6 +20,7 @@ from third_party_notices import (collect, component_relative, copy_component, ru
                                  verify_archive)
 
 
+# NoticeTests - class.
 class NoticeTests(unittest.TestCase):
     def test_release_notice_assets_retain_original_payload_and_exclude_executable(self):
         packaging = runpy.run_path(str(Path(__file__).with_name('package-release.py')))
