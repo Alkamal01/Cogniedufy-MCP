@@ -15,6 +15,7 @@ import type { ReviewFormat, ReviewGroup, ReviewPlanPreference } from './reviewPl
 import { LoadError, LoadingState } from './LoadState';
 import './reviewPlanning.css';
 
+/** ReviewPlanningProps - interface. */
 export interface ReviewPlanningProps {
   api: ClientBridge;
   scope: string;
