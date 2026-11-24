@@ -12,6 +12,7 @@ import type { ClientBridge } from '../../src/bridge';
 import type { FormationReview } from '../../src/types';
 
 const review: FormationReview = {detail:{formation:{id:'formation-real',name:'Confitures au XIIe siècle',description:'Un programme **sourcé**',status:'draft',enrollment_policy:'invitation'},version:{id:'version-real',formation_id:'formation-real',version:1,status:'draft'},modules:[{id:'m',stable_key:'histoire',title:'Conserver les fruits',position:1}],concepts:[{id:'c',stable_key:'c',module_stable_key:'histoire',label:'Le miel',outcomes:[{id:'o',statement:'Comparer les techniques',observable:'Citer deux différences'}],criteria:[{id:'cr',description:'Sources vérifiables'}]}]},publishable:true,issues:[],catalog_available:false};
+/** fixture - function. */
 function fixture(value=review){
  const api={formationVersions:vi.fn(async()=>({items:[review.detail.version],next_after:''})),formationReview:vi.fn(async()=>structuredClone(value)),openExternalLink:vi.fn(async()=>{})} as unknown as ClientBridge;
  const publish=vi.fn(async()=>true),clone=vi.fn(async()=>undefined),discuss=vi.fn();
