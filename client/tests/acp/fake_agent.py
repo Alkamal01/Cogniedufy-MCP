@@ -14,6 +14,7 @@ import sys
 import time
 
 
+# send - function.
 def send(packet):
     sys.stdout.write(json.dumps(packet, ensure_ascii=False) + "\n")
     sys.stdout.flush()
