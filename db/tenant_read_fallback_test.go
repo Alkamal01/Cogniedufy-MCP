@@ -21,6 +21,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// errTenantReadResetFailure is an internal variable.
 var errTenantReadResetFailure = errors.New("injected query_only reset failure")
 
 type tenantReadDriver struct {
