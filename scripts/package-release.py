@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# scripts/package-release.py
+#
+# Package release module.
+
 """Build supported portable archives and SHA256SUMS using the selected Go toolchain."""
 
 import argparse
