@@ -12,6 +12,7 @@ import remarkGfm from 'remark-gfm';
 import type { ClientBridge } from './bridge';
 import { Icon } from './icons';
 
+/** childText - function. */
 function childText(value:ReactNode):string { return Children.toArray(value).map(child=>typeof child==='string'||typeof child==='number'?String(child):isValidElement<{children?:ReactNode}>(child)?childText(child.props.children):'').join(''); }
 function CodeBlock({children}:{children:ReactNode}) {
   const [copied,setCopied]=useState(false);const [error,setError]=useState(false);
