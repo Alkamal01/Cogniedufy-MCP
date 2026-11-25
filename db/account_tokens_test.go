@@ -16,6 +16,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// verificationToken is an internal function.
 func verificationToken(learnerID, hash string) *models.AccountToken {
 	now := time.Now().UTC()
 	return &models.AccountToken{
