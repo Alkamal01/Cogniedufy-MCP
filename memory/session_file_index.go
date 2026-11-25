@@ -19,6 +19,7 @@ import (
 	"time"
 )
 
+// fileSessionIndexName is an internal constant.
 const fileSessionIndexName = ".session-index.json"
 const fileSessionIndexDirty = ".session-index-dirty"
 
