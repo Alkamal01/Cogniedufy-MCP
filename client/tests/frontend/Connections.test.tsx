@@ -13,6 +13,7 @@ import type { AgentTarget } from '../../src/types';
 import { client, initialState, target } from './clientFixture';
 
 const claude: AgentTarget = {id:'native:claude', label:'Claude — Windows', environment:'native', adapterPath:'C:\\Outils\\claude-agent-acp.cmd', available:true, detail:'Installé sous Windows'};
+/** props - function. */
 function props(): ComponentProps<typeof Connections> {
   const state = initialState();
   return {
