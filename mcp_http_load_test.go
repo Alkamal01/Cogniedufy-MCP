@@ -49,6 +49,7 @@ func activityDecision(turn map[string]any) map[string]any {
 	return decision
 }
 
+// mcpHTTPLoadLearner is an internal type.
 type mcpHTTPLoadLearner struct {
 	actor             models.Principal
 	domain            *models.Domain
