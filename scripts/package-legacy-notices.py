@@ -23,6 +23,7 @@ import zipfile
 from third_party_notices import collect, run_json, verify_contents
 
 
+# main - function.
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--version', required=True)
