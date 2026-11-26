@@ -18,6 +18,7 @@ import (
 	"go.opentelemetry.io/otel/sdk/metric/metricdata"
 )
 
+// panicSaaSObservationStore is an internal type.
 type panicSaaSObservationStore struct{ saasWorkerStore }
 
 func (panicSaaSObservationStore) BeginIntegrationDelivery(context.Context, models.TenantScope, models.TenantWebhookJob, int, time.Time) (*models.IntegrationDelivery, error) {
