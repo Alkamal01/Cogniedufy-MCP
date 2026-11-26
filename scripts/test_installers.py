@@ -14,6 +14,7 @@ import tempfile
 import unittest
 
 
+# InstallerFixture - class.
 class InstallerFixture:
     def __init__(self, root, system='Linux', machine='x86_64', goos='linux', arch='amd64', version='latest'):
         self.root, self.goos, self.arch = root, goos, arch
