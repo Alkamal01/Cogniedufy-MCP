@@ -13,6 +13,7 @@ export const target: AgentTarget = { id: 'wsl:Ubuntu', label: 'Codex — Ubuntu'
 export const intent: Intent = { id: 'intent-1', title: 'Comprendre les constellations', motivation: 'Observer le ciel', startingPoint: 'Je débute', goals: 'Reconnaître trois constellations', approach: 'Exemples visuels', constraints: '20 minutes le soir', designCriteria: 'Des étapes courtes', validated: true, revision: 1, createdAt: '2026-10-24T10:00:00Z', updatedAt: '2026-10-24T10:00:00Z' };
 export const conversation: Conversation = { id: 'conversation-1', title: 'Les constellations', intentId: intent.id, agentSessionId: 'agent-1', targetId: target.id, tutorBinding: 'local', createdAt: '2026-10-24T10:00:00Z', updatedAt: '2026-10-24T10:20:00Z', messages: [{ id: 'message-old', role: 'assistant', text: 'Commençons par observer la Grande Ourse.', createdAt: '2026-10-24T10:00:00Z', status: 'complete' }] };
 
+/** initialState - function. */
 export function initialState(connected = false): Snapshot {
   return { identity: { exists: false, backupConfirmed: false, needsBackup: false }, settings: { targetId: target.id, cwd: '/home/lea/apprendre', tutor: { mode: 'local', url: '', command: '/home/lea/bin/tutor-mcp', args: ['--local'] } }, intents: [], conversations: [], agentConnected: connected, tutorStatus: { connected, label: connected ? 'Tutor local' : 'Tutor non connecté' } };
 }
