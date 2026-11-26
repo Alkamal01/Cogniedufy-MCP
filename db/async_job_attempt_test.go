@@ -18,6 +18,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// asyncAttemptFixture is an internal type.
 type asyncAttemptFixture struct {
 	s, runtime *Store
 	scope      models.TenantScope
