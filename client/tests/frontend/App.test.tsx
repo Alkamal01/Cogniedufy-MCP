@@ -12,6 +12,7 @@ import type { ClientBridge } from '../../src/bridge';
 import { trainingFixture } from './trainingFixture';
 import { client, initialState, target, conversation } from './clientFixture';
 
+/** ready - function. */
 async function ready(api: ClientBridge) {
   render(<App api={api} />);
   await screen.findByRole('heading', { name: 'Qu’avez-vous envie d’apprendre ?' });
