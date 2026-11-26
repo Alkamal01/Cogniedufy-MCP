@@ -16,6 +16,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// routedToolStore is an internal type.
 type routedToolStore struct {
 	*db.Store
 	reads, writes int
