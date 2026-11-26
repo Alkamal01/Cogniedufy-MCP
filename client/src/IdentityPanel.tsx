@@ -11,6 +11,7 @@ import type { ClientBridge } from './bridge';
 import type { PublicIdentity } from './types';
 import { Icon } from './icons';
 
+/** IdentityPanel - React component. */
 export function IdentityPanel({ identity, api, busy, connected, institutionUrl, run }: { identity: PublicIdentity; api: ClientBridge; busy: boolean; connected: boolean; institutionUrl: string; run: (label: string, action: () => Promise<unknown>) => Promise<boolean> }) {
   const [nsec, setNsec] = useState('');
   const [phrase, setPhrase] = useState('');
