@@ -23,6 +23,7 @@ import (
 // Atomic because conformance subtests can provision databases concurrently.
 var testDBCounter atomic.Int64
 
+// sqliteTestDBTemplate is an internal variable.
 var sqliteTestDBTemplate struct {
 	sync.Once
 	data []byte
