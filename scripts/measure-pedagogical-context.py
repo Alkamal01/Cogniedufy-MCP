@@ -20,6 +20,7 @@ import tempfile
 import time
 
 
+# compact - function.
 def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).encode()
 
