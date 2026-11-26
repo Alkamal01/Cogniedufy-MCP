@@ -40,6 +40,7 @@ export function useAgentLimit(status: Snapshot['agentStatus']) {
   return activeLimit(status);
 }
 
+/** clockTime - function. */
 export function clockTime(at: number): string {
   return new Intl.DateTimeFormat(dateLocale(), { hour: '2-digit', minute: '2-digit' }).format(at);
 }
