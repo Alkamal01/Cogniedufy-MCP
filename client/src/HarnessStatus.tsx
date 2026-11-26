@@ -1,3 +1,9 @@
+/**
+ * client/src/HarnessStatus.tsx
+ *
+ * Harness status module.
+ */
+
 import { useEffect, useState } from 'react';
 import { t, dateLocale } from './i18n';
 import { activeLimit } from './model';
