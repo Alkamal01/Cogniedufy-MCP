@@ -13,6 +13,7 @@ import (
 	"tutor-mcp/auth"
 )
 
+// TestAdministrativeGuardsRunOnceAndBeforeExpensiveWork is an exported function.
 func TestAdministrativeGuardsRunOnceAndBeforeExpensiveWork(t *testing.T) {
 	ip, principal := auth.NewRateLimiter(0, 1), auth.NewRateLimiter(0, 1)
 	defer ip.Stop()
