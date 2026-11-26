@@ -33,6 +33,7 @@ import (
 	_ "modernc.org/sqlite"
 )
 
+// authTestDBTemplate is an internal variable.
 var authTestDBTemplate struct {
 	sync.Once
 	data []byte
