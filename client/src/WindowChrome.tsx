@@ -10,6 +10,7 @@ import { getCurrentWindow } from '@tauri-apps/api/window';
 import { t, useTranslation } from './i18n';
 import { Icon } from './icons';
 
+/** WindowControls - interface. */
 export interface WindowControls {
   minimize(): Promise<void>;
   toggleMaximize(): Promise<void>;
