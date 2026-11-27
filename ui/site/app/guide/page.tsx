@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/guide/' },
 };
 
+/** BeginnerGuide - React component. */
 export default function BeginnerGuide() {
   return <>
     <Header current="guide" />
