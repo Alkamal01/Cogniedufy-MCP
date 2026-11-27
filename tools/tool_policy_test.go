@@ -16,6 +16,7 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 
+// TestToolPolicyRejectsAmbiguousOrUnboundedConsent is an exported function.
 func TestToolPolicyRejectsAmbiguousOrUnboundedConsent(t *testing.T) {
 	for _, raw := range []string{
 		``, `null`, `[]`, `{}`, `{"default":"always"}`,
