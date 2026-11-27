@@ -25,6 +25,7 @@ function freshState(): Snapshot {
   state.settings.tutor = { mode: 'remote', activity: 'auto', url: '', command: '', args: [] };
   return state;
 }
+/** accountState - function. */
 function accountState(): Snapshot {
   const state = freshState();
   state.identity = { exists: true, npub: 'npub1lea', recoveryNpub: 'npub1recovery', backupConfirmed: true, needsBackup: false };
