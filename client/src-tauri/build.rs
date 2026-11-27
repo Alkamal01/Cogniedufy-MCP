@@ -1,3 +1,7 @@
+// client/src-tauri/build.rs
+//
+// Build module.
+
 fn main() {
     #[cfg(feature = "desktop")]
     {
