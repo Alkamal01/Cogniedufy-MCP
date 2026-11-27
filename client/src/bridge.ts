@@ -1,3 +1,9 @@
+/**
+ * client/src/bridge.ts
+ *
+ * Bridge module.
+ */
+
 import { invoke, isTauri } from '@tauri-apps/api/core';
 import { listen } from '@tauri-apps/api/event';
 import type { AgentConfiguration, McpTool, AgentConnection, AgentTarget, Conversation, FormationReview, FormationVersion, Intent, Institution, PublicIdentity, JsonRecord, PromptResult, Settings, Snapshot, TutorOverview, TutorStatus } from './types';
