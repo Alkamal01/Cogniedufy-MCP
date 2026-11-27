@@ -8,6 +8,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { GITHUB_REPO, parseLatestRelease, releaseSnapshot, withLatestClient } from '../lib/releases.ts';
 
+/** candidate - function. */
 function candidate({ version = 'v9.0.0', client = true, ...extra } = {}) {
   const names = ['tutor-mcp_linux_amd64.tar.gz', 'SHA256SUMS'];
   if (client) names.push('Tutor_ACP_2.0.0_windows_x64-setup.exe');
