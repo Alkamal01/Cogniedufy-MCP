@@ -39,6 +39,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', site: '@TutorMCP', creator: '@TutorMCP', title: 'Tutor MCP — Keep learning. Grow together.', description, images: ['/opengraph-image.png'] },
 };
 
+/** RootLayout - React component. */
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} ${mono.variable}`}>
