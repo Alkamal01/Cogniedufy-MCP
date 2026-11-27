@@ -1,3 +1,9 @@
+/**
+ * ui/site/components/downloads.tsx
+ *
+ * Downloads module.
+ */
+
 'use client';
 
 import Link from 'next/link';
