@@ -1,3 +1,9 @@
+/**
+ * client/src/model.ts
+ *
+ * Model module.
+ */
+
 import { t, dateLocale } from './i18n';
 import type { AgentLimitKind, AgentReconnect, Intent, JsonRecord, PermissionRequest, Snapshot, ToolActivity, TutorOverview } from './types';
 
