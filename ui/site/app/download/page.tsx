@@ -1,3 +1,9 @@
+/**
+ * ui/site/app/download/page.tsx
+ *
+ * Route page module.
+ */
+
 import type { Metadata } from 'next';
 import { Footer, Header } from '@/components/chrome';
 import { Downloads } from '@/components/downloads';
