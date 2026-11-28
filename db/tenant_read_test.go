@@ -19,6 +19,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// sqliteReaderTestStore is an internal function.
 func sqliteReaderTestStore(t *testing.T) *Store {
 	t.Helper()
 	template, err := sqliteTestDBTemplateBytes()
