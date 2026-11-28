@@ -1,3 +1,9 @@
+/**
+ * client/src/conversationFiles.ts
+ *
+ * Conversation files module.
+ */
+
 import { learningProtocolFences } from './learningActivityModel';
 
 export interface TextAttachment {name:string;content:string}
