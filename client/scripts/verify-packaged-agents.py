@@ -17,6 +17,7 @@ import sys
 import tempfile
 import time
 
+# AgentProcess - class.
 class AgentProcess:
     """Own the complete test process tree, including native vendor children."""
     def __init__(self, argv, **kwargs):
