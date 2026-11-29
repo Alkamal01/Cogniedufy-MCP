@@ -17,6 +17,7 @@ const systems = [
   { id: 'windows', label: 'Windows', extension: 'zip' },
 ] as const;
 
+/** Downloads - React component. */
 export function Downloads() {
   const [release, setRelease] = useState(releaseSnapshot);
   const [checked, setChecked] = useState(false);
