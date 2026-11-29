@@ -19,6 +19,7 @@ import (
 	"tutor-mcp/internal/privatefs"
 )
 
+// configureProfileCommand is an internal function.
 func configureProfileCommand(ctx context.Context, options commandOptions, output io.Writer) (bool, error) {
 	if options.Profile == "institution" {
 		// Reuse every production configuration gate, including separate runtime
