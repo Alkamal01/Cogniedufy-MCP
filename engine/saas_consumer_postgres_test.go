@@ -21,6 +21,7 @@ import (
 	"github.com/jackc/pgx/v5"
 )
 
+// TestSaaSConsumerPostgresRestrictedRuntimeDelivery is an exported function.
 func TestSaaSConsumerPostgresRestrictedRuntimeDelivery(t *testing.T) {
 	raw, fixture, runtime := tenantDeliveryTestStore(t, "postgres")
 	keyring, err := db.NewIntegrationSecretKeyring("key:"+base64.StdEncoding.EncodeToString(make([]byte, 32)), "key")
