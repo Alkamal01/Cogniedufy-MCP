@@ -1,3 +1,9 @@
+/**
+ * ui/site/app/page.tsx
+ *
+ * Route page module.
+ */
+
 import Link from 'next/link';
 import { Footer, Header } from '@/components/chrome';
 import { ClientWindow, InstitutionPreview } from '@/components/mock';
