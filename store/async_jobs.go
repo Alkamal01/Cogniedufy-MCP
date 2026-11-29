@@ -16,6 +16,7 @@ import (
 // Storage failures and unavailable retained keys must remain retryable.
 var ErrWebhookPermanent = errors.New("webhook configuration is unavailable or invalid")
 
+// AsyncJobAttemptStore is an exported type.
 type AsyncJobAttemptStore interface {
 	// FinalizeAsyncJobAttempt owns an independent tenant transaction. Callers
 	// must not invoke it from a tenant transaction or a transaction-scoped Store.
