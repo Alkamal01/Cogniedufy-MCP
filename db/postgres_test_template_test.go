@@ -37,6 +37,7 @@ import (
 
 const postgresTestTemplateSchema = "t_template"
 
+// postgresTestTemplate is an internal variable.
 var postgresTestTemplate struct {
 	sync.Once
 	admin    *sql.DB  // connected to the configured database
