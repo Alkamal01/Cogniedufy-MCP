@@ -1,3 +1,9 @@
+/**
+ * ui/site/app/sitemap.ts
+ *
+ * Sitemap module.
+ */
+
 import type { MetadataRoute } from 'next';
 import { installationGuides } from '@/lib/installation-guides';
 import { learningGuides } from '@/lib/learning-guides';
