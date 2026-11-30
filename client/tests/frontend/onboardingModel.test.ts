@@ -9,6 +9,7 @@ import { awaitingAuthorization, legacySetupComplete, normalizeTutorUrl, onboardi
 import type { Snapshot } from '../../src/types';
 import { conversation, initialState } from './clientFixture';
 
+/** fresh - function. */
 function fresh(): Snapshot {
   const state = initialState();
   state.settings.targetId = '';
