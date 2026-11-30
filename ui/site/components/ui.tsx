@@ -1,3 +1,9 @@
+/**
+ * ui/site/components/ui.tsx
+ *
+ * Ui module.
+ */
+
 import type { ReactNode } from 'react';
 import { releaseSnapshot } from '@/lib/releases';
 
