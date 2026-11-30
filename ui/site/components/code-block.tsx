@@ -8,6 +8,7 @@
 
 import { useState } from 'react';
 
+/** CodeBlock - React component. */
 export function CodeBlock({ code, label = 'Example' }: { code: string; label?: string }) {
   const [copied, setCopied] = useState<string | null>(null);
   const [failed, setFailed] = useState<string | null>(null);
