@@ -37,6 +37,7 @@ CREATE INDEX idx_narrative_sessions_pending_tenant
  WHERE scope = 'session' AND session_indexed_version <> version;
 `
 
+// _ is an internal variable.
 var _ memory.SessionNarrativeIndex = (*Store)(nil)
 
 func (s *Store) withSessionIndexScope(ctx context.Context, scope models.TenantScope, fn func(context.Context, *Store) error) error {
