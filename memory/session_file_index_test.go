@@ -1,3 +1,7 @@
+// memory/session_file_index_test.go
+//
+// Test suite.
+
 package memory
 
 import (
