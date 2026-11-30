@@ -1,3 +1,9 @@
+/**
+ * client/src/WorkspaceTraining.tsx
+ *
+ * Workspace training module.
+ */
+
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ClientBridge } from './bridge';
 import { Icon } from './icons';
