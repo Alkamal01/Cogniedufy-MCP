@@ -36,6 +36,7 @@ import (
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
 
+// mcpHTTPTestIssuer is an internal constant.
 const mcpHTTPTestIssuer = "https://mcp-http.test"
 
 type mcpHTTPFixture struct {
