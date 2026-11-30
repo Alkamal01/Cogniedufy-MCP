@@ -1,3 +1,9 @@
+/**
+ * client/src/studyRequests.ts
+ *
+ * Study requests module.
+ */
+
 import type { ClientBridge } from './bridge';
 import { t } from './i18n';
 import { learningProtocolFences } from './learningActivityModel';
