@@ -6,6 +6,7 @@
 
 import { learningProtocolFences } from './learningActivityModel';
 
+/** TextAttachment - interface. */
 export interface TextAttachment {name:string;content:string}
 const maxFileBytes = 32_000;
 const maxMessageBytes = 64_000;
