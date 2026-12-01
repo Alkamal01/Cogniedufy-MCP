@@ -10,6 +10,7 @@ import { learningGuides } from '@/lib/learning-guides';
 
 export const dynamic = 'force-static';
 
+/** sitemap - function. */
 export default function sitemap(): MetadataRoute.Sitemap {
   return ['/', '/download/', '/docs/', '/guide/', '/mentions-legales/',
     ...installationGuides.map(guide => `/docs/${guide.slug}/`),
