@@ -80,6 +80,7 @@ func TestPedagogicalDecisionCreateGetIsolationAndImmutability(t *testing.T) {
 	}
 }
 
+// TestPedagogicalDecisionBoundAttemptScopeAndImmutableBinding is an exported function.
 func TestPedagogicalDecisionBoundAttemptScopeAndImmutableBinding(t *testing.T) {
 	s := setupTestDB(t)
 	ctx := context.Background()
