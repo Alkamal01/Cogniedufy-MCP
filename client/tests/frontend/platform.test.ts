@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/platform.test.ts
+ *
+ * Test suite.
+ */
+
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { shortcutModifier } from '../../src/platform';
 
