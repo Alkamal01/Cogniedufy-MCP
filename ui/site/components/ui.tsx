@@ -13,6 +13,7 @@ export const CLIENT_VERSION = releaseSnapshot.clientVersion;
 export const RELEASE = releaseSnapshot.url;
 export const CLIENT_DOWNLOAD = releaseSnapshot.client.url;
 
+/** Wordmark - React component. */
 export function Wordmark({ size = 17, still = false }: { size?: number; still?: boolean }) {
   return (
     <span className="wm" style={{ fontSize: size }}>
