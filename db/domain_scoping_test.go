@@ -1,3 +1,7 @@
+// db/domain_scoping_test.go
+//
+// Test suite.
+
 package db
 
 import (
