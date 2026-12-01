@@ -1,3 +1,9 @@
+/**
+ * client/tests/frontend/learningActivityModel.test.ts
+ *
+ * Test suite.
+ */
+
 import { describe, expect, it } from 'vitest';
 import { parseLearningContent, parseLearningResponse, responseMatchesActivity, serializeLearningResponse, validateLearningActivity, validateLearningResponse } from '../../src/learningActivityModel';
 import type { ExerciseActivity, LearningActivity, LearningResponse } from '../../src/learningActivityModel';
