@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/download/' },
 };
 
+/** DownloadPage - React component. */
 export default function DownloadPage() {
   return <><Header current="download" /><main id="main"><div className="wrap"><header className="doc-head"><p className="eyebrow">Open source · MIT licensed</p><h1>Your next chapter starts here.</h1><p className="lead">Get Tutor ACP to learn with your community. Get Tutor MCP to run your own learning engine. Both are open source; your AI provider account stays separate.</p></header><Downloads /></div></main><Footer /></>;
 }
