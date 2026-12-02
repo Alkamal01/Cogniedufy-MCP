@@ -7,6 +7,7 @@
 import { t, dateLocale } from './i18n';
 import type { AgentLimitKind, AgentReconnect, Intent, JsonRecord, PermissionRequest, Snapshot, ToolActivity, TutorOverview } from './types';
 
+/** record - function. */
 export function record(value: unknown): JsonRecord {
   return value && typeof value === 'object' && !Array.isArray(value) ? value as JsonRecord : {};
 }
