@@ -22,6 +22,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestHobbyInvitationFormDoesNotCreateAccountOnOpen is an exported function.
 func TestHobbyInvitationFormDoesNotCreateAccountOnOpen(t *testing.T) {
 	s, store := newTestServer(t)
 	ctx := context.Background()
