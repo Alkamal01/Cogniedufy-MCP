@@ -25,6 +25,7 @@ const chunk = (sessionId: string, text: string) =>
 const tagged = (sessionId: string, text: string, conversationId: string, turnId?: string) =>
   ({...chunk(sessionId, text), conversationId, ...(turnId ? {turnId} : {})});
 
+/** send - function. */
 async function send(text: string) {
   await userEvent.type(screen.getByLabelText('Message au tuteur'), text);
   await userEvent.click(screen.getByRole('button', {name:'Envoyer (Ctrl Entrée)'}));
