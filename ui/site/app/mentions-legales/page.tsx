@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
+/** Legal - React component. */
 export default function Legal() {
   return (
     <>
