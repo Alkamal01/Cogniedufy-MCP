@@ -19,6 +19,7 @@ import (
 	"golang.org/x/crypto/bcrypt"
 )
 
+// TestRegistrationPreHijackCannotActivateFromMailboxClick is an exported function.
 func TestRegistrationPreHijackCannotActivateFromMailboxClick(t *testing.T) {
 	setTestSecret(t)
 	s, dbStore := newTestServer(t)
