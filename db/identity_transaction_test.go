@@ -17,6 +17,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// TestPrincipalValidationWorksInReadOnlyTransaction is an exported function.
 func TestPrincipalValidationWorksInReadOnlyTransaction(t *testing.T) {
 	s := setupTestDB(t)
 	p, err := s.GetPrincipalForLearner(t.Context(), "L1", []string{models.OAuthScopeLearner})
