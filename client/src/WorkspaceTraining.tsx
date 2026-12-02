@@ -11,6 +11,7 @@ import { t } from './i18n';
 import { LoadError, LoadingState } from './LoadState';
 import type { Training, TrainingDocument, TrainingPage } from './types';
 
+/** WorkspaceTrainings - interface. */
 export interface WorkspaceTrainings { items:Training[]; error:boolean; loading:boolean; retry:()=>void }
 
 export function useWorkspaceTrainings(api:ClientBridge, connected:boolean, scope:string, epoch:number):WorkspaceTrainings {
