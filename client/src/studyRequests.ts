@@ -9,6 +9,7 @@ import { t } from './i18n';
 import { learningProtocolFences } from './learningActivityModel';
 import type { ConversationContext, Settings, Snapshot, TutorOverview } from './types';
 
+/** StudyFormat - type alias. */
 export type StudyFormat = 'quiz' | 'flashcard';
 export interface StudyRequest {
   version: 1;
