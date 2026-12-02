@@ -19,6 +19,7 @@ import { client, initialState } from './clientFixture';
 const institution: InstitutionOverview = { institution: { id: 'tenant-1', name: 'Institution pilote' }, membership: { id: 'member-1', roles: ['owner'], status: 'active' }, capabilities: { manage_members: true, transfer_ownership: false, request_erasure: true, last_owner: false }, personal_learning: true, erasure_requests: [] };
 const identity = { exists: true, npub: 'npub1identity', recoveryNpub: 'npub1recovery', backupConfirmed: false, needsBackup: true };
 const run = async (_label: string, action: () => Promise<unknown>) => { await action(); return true; };
+/** deferred - function. */
 function deferred<T>() { let resolve!: (value: T) => void; let reject!: (reason: unknown) => void; const promise = new Promise<T>((ok, ko) => { resolve = ok; reject = ko; }); return { promise, resolve, reject }; }
 
 describe('états de lecture et d’échec', () => {
