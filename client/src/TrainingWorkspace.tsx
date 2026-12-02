@@ -12,6 +12,7 @@ import { Icon } from './icons';
 import { displayDate, errorMessage, statusLabel } from './model';
 import type { CurriculumConcept, Training, TrainingDocument, TrainingPage, TrainingProgramme } from './types';
 
+/** Tab - type alias. */
 type Tab = 'programme' | 'progress' | 'access';
 const kindNames = { personal: 'Personnelle privée', institutional: 'Institutionnelle', shared: 'Partagée' };
 const audienceNames: Record<string,string> = { private: 'Vous uniquement', open: 'Tous les membres de l’institution', invitation: 'Membres invités uniquement', approval: 'Membres de l’institution, sur demande' };
