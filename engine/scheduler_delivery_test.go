@@ -20,6 +20,7 @@ import (
 	storeport "tutor-mcp/store"
 )
 
+// webhookRoundTripFunc is an internal type.
 type webhookRoundTripFunc func(*http.Request) (*http.Response, error)
 
 func (fn webhookRoundTripFunc) RoundTrip(request *http.Request) (*http.Response, error) {
