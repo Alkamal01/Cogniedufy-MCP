@@ -16,6 +16,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// definedAssessmentRubricJSON is an internal constant.
 const definedAssessmentRubricJSON = `{
 	"criteria":[
 		{"id":"correctness","description":"Produces the exact numerical result with its unit.","max_score":2,
