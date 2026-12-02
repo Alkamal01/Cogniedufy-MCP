@@ -18,6 +18,7 @@ import { trainingFixture } from './trainingFixture';
 
 const scope = 'profile-alex:institution-one';
 const plan: ReviewPlanPreference = { enabled: true, format: 'quiz' };
+/** formation - function. */
 function formation(id = 'personal:go', name = 'Go', due = '2026-10-28T08:00:00Z'): Training {
   return { ...trainingFixture().training, id, name, domain_id: id.replace('personal:', ''), progress: due ? [{ concept: 'Variables', mastery: 0.4, next_review: due }] : [] };
 }
