@@ -8,6 +8,7 @@ import { invoke, isTauri } from '@tauri-apps/api/core';
 import { listen } from '@tauri-apps/api/event';
 import type { AgentConfiguration, McpTool, AgentConnection, AgentTarget, Conversation, FormationReview, FormationVersion, Intent, Institution, PublicIdentity, JsonRecord, PromptResult, Settings, Snapshot, TutorOverview, TutorStatus } from './types';
 
+/** call - function. */
 function call<T>(command: string, args?: Record<string, unknown>): Promise<T> {
   if (!isTauri()) {
     return Promise.reject(new Error('Ouvrez Tutor depuis son application installée. La prévisualisation web ne peut pas lancer votre agent IA ni accéder à vos connexions.'));
