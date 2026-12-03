@@ -16,6 +16,7 @@ import (
 	"time"
 )
 
+// fileIndexTestSetup is an internal function.
 func fileIndexTestSetup(t *testing.T) string {
 	t.Helper()
 	t.Setenv("TUTOR_MCP_MEMORY_ROOT", t.TempDir())
