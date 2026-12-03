@@ -20,6 +20,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// narrativeIndexWorker is an internal variable.
 var narrativeIndexWorker = models.WorkerPrincipal{ActorID: "narrative-index"}
 
 func repairSessionIndexScope(ctx context.Context, persistence *db.Store, scope models.TenantScope, batch int) (db.SessionIndexBackfillReport, error) {
