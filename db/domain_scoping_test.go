@@ -12,6 +12,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestConceptStateIsScopedByDomain is an exported function.
 func TestConceptStateIsScopedByDomain(t *testing.T) {
 	s := setupTestDB(t)
 	ctx := context.Background()
