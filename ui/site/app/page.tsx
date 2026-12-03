@@ -27,6 +27,7 @@ const sharingSteps = [
   ['Let people make it their own', 'Members choose to enrol and learn at their own pace. Their enrolled version stays stable as the course evolves.'],
 ];
 
+/** Home - React component. */
 export default function Home() {
   return (
     <>
