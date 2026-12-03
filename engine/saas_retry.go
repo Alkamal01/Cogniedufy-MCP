@@ -13,6 +13,7 @@ import (
 	"time"
 )
 
+// maxIntegrationBackoff is an internal constant.
 const maxIntegrationBackoff = 64 * time.Minute
 const maxIntegrationRetryAfter = 24 * time.Hour
 
