@@ -16,6 +16,7 @@ import (
 	"tutor-mcp/models"
 )
 
+// TestMCPHTTPExistingSessionIsRevokedBeforeErasureDeletesData is an exported function.
 func TestMCPHTTPExistingSessionIsRevokedBeforeErasureDeletesData(t *testing.T) {
 	configureMCPHTTPTestJWT(t)
 	for _, backend := range []string{"sqlite", "postgres"} {
