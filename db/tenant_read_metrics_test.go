@@ -14,6 +14,7 @@ import (
 	"go.opentelemetry.io/otel/sdk/metric/metricdata"
 )
 
+// TestTenantReadPoolMetricsDistinguishPhysicalPools is an exported function.
 func TestTenantReadPoolMetricsDistinguishPhysicalPools(t *testing.T) {
 	for _, separate := range []bool{false, true} {
 		t.Run(map[bool]string{false: "shared", true: "sqlite_reader_writer"}[separate], func(t *testing.T) {
