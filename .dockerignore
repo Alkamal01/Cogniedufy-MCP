@@ -1,1 +1,4 @@
 target
+connector.env
+.env
+.git

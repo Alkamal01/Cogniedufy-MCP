@@ -4,6 +4,53 @@ The connector stores nothing, so it runs on any host that can serve HTTPS:
 a small VM, a container platform, or your own computer behind a tunnel.
 Learner data stays in each learner's Google Drive, Dropbox or OneDrive.
 
+## Free hosting with Cloudflare Tunnel
+
+This runs the connector on any machine you keep switched on (a spare computer, a
+Raspberry Pi, or a free cloud VM such as Oracle Cloud's Always Free tier) and
+uses a free Cloudflare Tunnel for HTTPS. No port is opened on the machine.
+
+You need a domain on Cloudflare (the free plan is enough) and Docker with Compose.
+
+1. **Create the tunnel.** In the Cloudflare dashboard open Zero Trust, then
+   Networks, Tunnels, and create a tunnel of type Cloudflared. Copy its token.
+2. **Add a public hostname** to the tunnel: subdomain `connect`, your domain,
+   service type `HTTP`, URL `connector:8080`.
+3. **Register the storage apps** (see step 2 below) with redirect URIs on
+   `https://connect.<your domain>/callback/<provider>`.
+4. **Configure.** On the machine, in a clone of this repository:
+
+   ```bash
+   cp connector.env.example connector.env
+   cp .env.example .env
+   docker compose run --rm --no-deps connector generate-key
+   ```
+
+   Put the printed key in `COGNIEDUFY_SEALING_KEYS`, set
+   `COGNIEDUFY_PUBLIC_URL=https://connect.<your domain>`, fill in the storage app
+   credentials, and put the tunnel token in `.env`.
+5. **Start it.**
+
+   ```bash
+   docker compose up -d --build
+   ```
+
+   Check `https://connect.<your domain>/healthz`. It answers `ok`.
+6. **Add it to a chatbot** with the address `https://connect.<your domain>/mcp`.
+
+To update: `git pull && docker compose up -d --build`. Logs:
+`docker compose logs -f connector`.
+
+Cloudflare settings to check for the connector hostname:
+
+- Turn off Bot Fight Mode, or add a WAF rule that skips bot checks for
+  `connect.<your domain>`. Chatbot providers call the connector from their
+  servers, and bot challenges block them.
+- Leave caching at its default. Cloudflare does not cache the MCP requests
+  (they are POSTs), and the sign-in pages are sent with `no-store`.
+
+The rest of this guide covers the same steps without Cloudflare.
+
 ## 1. Build
 
 ```bash
