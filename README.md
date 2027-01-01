@@ -52,6 +52,7 @@ in your storage account settings and delete its app data there.
 | Assessments | `prepare_assessment_attempt`, `submit_assessment_attempt`, `transfer_challenge` |
 | Self-awareness | `calibration_check`, `record_calibration_result`, `record_affect` |
 | Memory | `get_memory_state`, `update_learner_memory`, `update_learner_profile` |
+| Institutions | `join_institution`, `share_progress`, `set_progress_sharing`, `claim_badge`, `leave_cohort` |
 
 Assessments use a rubric fixed before the learner answers, so a pass cannot be
 decided after the fact.
@@ -74,9 +75,10 @@ cogniedufy-connector stdio --data-dir ~/CogniEdufy
 ## Institutions
 
 Schools and training teams can run the optional hub (`cogniedufy-hub`) to manage
-members, cohorts and course catalogues. A learner's full history stays in their
-own storage; only progress they agree to share goes to the hub. Sending that
-progress from the connector is not built yet.
+members, cohorts and course catalogues. A learner joins a cohort from the chat with
+the hub address the institution gives them. Their full history stays in their own
+storage; only per-concept summaries they agree to share go to the hub. Badges are
+Open Badges 3.0 credentials the learner keeps in their storage.
 
 ## Repository
 

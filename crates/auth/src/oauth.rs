@@ -723,6 +723,7 @@ async fn callback(
             resource: pending.resource.clone(),
             auth_time: Utc::now().timestamp(),
             provider_access_token: cache_access_token(&svc, &tokens),
+            verified_email: tokens.verified_email.clone(),
         },
         code_challenge: pending.code_challenge.clone(),
         redirect_uri: pending.redirect_uri.clone(),

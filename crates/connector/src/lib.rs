@@ -6,6 +6,7 @@
 
 pub mod access;
 pub mod course;
+pub mod institution;
 pub mod memory;
 pub mod server;
 pub mod service;

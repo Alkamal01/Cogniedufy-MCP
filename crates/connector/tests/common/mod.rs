@@ -21,13 +21,33 @@ pub struct Client {
 
 impl Client {
     pub fn new() -> Self {
+        Self::build(None, Default::default())
+    }
+
+    /// A client whose learner has a hub identity and whose connector has
+    /// institution settings.
+    pub fn for_institution(
+        identity: cogniedufy_hub::Identity,
+        email: Option<String>,
+        settings: cogniedufy_connector::institution::InstitutionSettings,
+    ) -> Self {
+        Self::build(Some((identity, email)), settings)
+    }
+
+    fn build(
+        identity: Option<(cogniedufy_hub::Identity, Option<String>)>,
+        settings: cogniedufy_connector::institution::InstitutionSettings,
+    ) -> Self {
         let storage = MemoryStorage::new();
-        let fixed = LearnerStorage::fixed(Arc::new(storage.clone()), "test storage");
+        let mut fixed = LearnerStorage::fixed(Arc::new(storage.clone()), "test storage");
+        if let Some((id, email)) = identity {
+            fixed = fixed.with_identity(id, email);
+        }
         let mut config = StreamableHttpServerConfig::default();
         config.legacy_session_mode = false;
         config.json_response = true;
         let service = StreamableHttpService::new(
-            move || Ok(Connector::with_storage(fixed.clone())),
+            move || Ok(Connector::with_storage(fixed.clone()).with_institutions(settings.clone())),
             Arc::new(LocalSessionManager::default()),
             config,
         );

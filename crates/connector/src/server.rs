@@ -12,6 +12,14 @@ use crate::{access::attach_storage, service::Connector};
 
 /// Builds the full HTTP application.
 pub fn app(auth: AuthService) -> Router {
+    app_with(auth, Default::default())
+}
+
+/// The connector with institution features configured.
+pub fn app_with(
+    auth: AuthService,
+    institutions: crate::institution::InstitutionSettings,
+) -> Router {
     let config = auth.config();
     let mcp_path = config.mcp_path.clone();
     let host = url_host(&config.public_base_url);
@@ -23,7 +31,7 @@ pub fn app(auth: AuthService) -> Router {
     mcp_config.allowed_hosts = vec![host.clone(), "localhost".into(), "127.0.0.1".into()];
 
     let mcp = StreamableHttpService::new(
-        || Ok(Connector::per_request()),
+        move || Ok(Connector::per_request().with_institutions(institutions.clone())),
         Arc::new(LocalSessionManager::default()),
         mcp_config,
     );

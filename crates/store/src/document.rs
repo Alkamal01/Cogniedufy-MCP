@@ -432,6 +432,28 @@ impl AppliedOps {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// Floats must survive write and read unchanged, or the checksum breaks.
+    #[tokio::test]
+    async fn floats_round_trip_through_checksums() {
+        let storage = crate::MemoryStorage::new();
+        let mut x: f64 = 0.123_456_789_012_345_67;
+        let values: Vec<f64> = (0..2000)
+            .map(|i| {
+                x = (x * 1.618_033_988_749_895 + f64::from(i) * 1e-7).fract();
+                x
+            })
+            .chain([0.1 + 0.2, 1e-300, 5e-324, 0.857_391_823_759_213_2, f64::MAX])
+            .collect();
+        write_document(&storage, "f.json", "t", 1, &values, None)
+            .await
+            .unwrap();
+        let back = read_document::<Vec<f64>, _, _>(&storage, "f.json", "t", 1, identity_migration)
+            .await
+            .unwrap()
+            .unwrap();
+        assert_eq!(back.data, values);
+    }
     use serde_json::json;
 
     #[test]

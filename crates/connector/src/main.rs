@@ -40,7 +40,15 @@ async fn main() -> anyhow::Result<()> {
             );
             Ok(())
         }
-        Some(other) => bail!("unknown command {other}; use serve, stdio or generate-key"),
+        Some("generate-connector-key") => {
+            let key = cogniedufy_hub::SigningKey::generate();
+            println!("COGNIEDUFY_CONNECTOR_KEY={}", key.to_base64());
+            println!("# Key id for institutions to trust: {}", key.key_id());
+            Ok(())
+        }
+        Some(other) => bail!(
+            "unknown command {other}; use serve, stdio, generate-key or generate-connector-key"
+        ),
     }
 }
 
@@ -53,7 +61,12 @@ fn flag(args: &[String], name: &str) -> Option<String> {
 
 async fn serve() -> anyhow::Result<()> {
     let config = AuthConfig::from_env().context("reading connector configuration")?;
-    let app = server::app(AuthService::new(config));
+    let institutions = cogniedufy_connector::institution::InstitutionSettings::from_env()?;
+    match &institutions.key {
+        Some(key) => tracing::info!(key_id = %key.key_id(), "institution features on"),
+        None => tracing::info!("institution features off: COGNIEDUFY_CONNECTOR_KEY not set"),
+    }
+    let app = server::app_with(AuthService::new(config), institutions);
     let port = std::env::var("PORT").unwrap_or_else(|_| "8080".into());
     let listener = tokio::net::TcpListener::bind(format!("0.0.0.0:{port}")).await?;
     tracing::info!(%port, "cogniedufy connector listening");

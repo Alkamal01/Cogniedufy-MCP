@@ -2,6 +2,7 @@
 //! combined in [`crate::service::Connector`].
 
 pub mod evidence_tools;
+pub mod institution_tools;
 pub mod learning_tools;
 pub mod memory_tools;
 

@@ -96,6 +96,8 @@ Files in the learner's storage:
 | --- | --- |
 | `courses/<id>.json` | Course map, phase, concept states, interaction log, evidence, open session |
 | `profile.json` | Learner-stated preferences |
+| `institutions.json` | Cohorts joined and badges held |
+| `badges/*.json` | Badge credentials |
 | `memory.json` | Learner memory, pending observations, concept notes, session summaries, archives |
 
 Tools:
@@ -113,11 +115,11 @@ Tools:
 | `calibration_check`, `record_calibration_result` | Learner's prediction against the result |
 | `record_affect` | Mood check-ins at session start and end |
 | `update_learner_profile`, `get_learner_profile` | Device, objective, language (`profile.json`) |
+| `join_institution`, `list_institutions`, `leave_cohort` | Cohort enrolment through a hub; creates the course from the signed formation |
+| `share_progress`, `set_progress_sharing` | Signed per-concept summaries, only with consent |
+| `claim_badge` | Open Badges 3.0 credential for a demonstrated concept or a completed course |
 | `update_learner_memory`, `get_memory_state` | Narrative memory with the Go context budget |
 | `connection_status` | Storage location and files |
-
-Not ported yet: sending progress reports and badges to an institution hub. The hub
-server accepts them; the connector does not send them yet.
 
 ## Checks
 

@@ -273,6 +273,8 @@ pub struct ProviderTokens {
     pub refresh_token: Option<String>,
     /// Stable account id when the response identifies the account.
     pub account_id: Option<String>,
+    /// Email address the provider states it has verified (Google only).
+    pub verified_email: Option<String>,
 }
 
 impl fmt::Debug for ProviderTokens {
@@ -285,6 +287,7 @@ impl fmt::Debug for ProviderTokens {
                 &self.refresh_token.as_ref().map(|_| "<redacted>"),
             )
             .field("account_id", &self.account_id.is_some())
+            .field("verified_email", &self.verified_email.is_some())
             .finish()
     }
 }
@@ -588,18 +591,20 @@ fn parse_tokens(cfg: &ProviderConfig, raw: &Value) -> Result<ProviderTokens, Pro
     }
     .filter(|n| *n > 0)
     .unwrap_or(DEFAULT_EXPIRES_IN_SECS);
+    let id_token = raw.get("id_token").and_then(Value::as_str);
     let account_id = match cfg.kind {
         ProviderKind::Dropbox => string_field(raw, "account_id"),
-        ProviderKind::Google | ProviderKind::Microsoft => raw
-            .get("id_token")
-            .and_then(Value::as_str)
-            .and_then(|jwt| id_token_subject(cfg, jwt)),
+        ProviderKind::Google | ProviderKind::Microsoft => {
+            id_token.and_then(|jwt| id_token_subject(cfg, jwt))
+        }
     };
+    let verified_email = id_token.and_then(|jwt| id_token_verified_email(cfg, jwt));
     Ok(ProviderTokens {
         access_token,
         expires_at: Utc::now() + TimeDelta::seconds(expires_in),
         refresh_token: string_field(raw, "refresh_token"),
         account_id,
+        verified_email,
     })
 }
 
@@ -607,7 +612,7 @@ fn parse_tokens(cfg: &ProviderConfig, raw: &Value) -> Result<ProviderTokens, Pro
 /// provider's token endpoint over TLS. OpenID Connect Core 3.1.3.7 allows the
 /// TLS server validation to stand in for signature validation in this case;
 /// the audience is still checked.
-fn id_token_subject(cfg: &ProviderConfig, jwt: &str) -> Option<String> {
+fn id_token_claims(cfg: &ProviderConfig, jwt: &str) -> Option<Value> {
     let payload = jwt.split('.').nth(1)?;
     let bytes = URL_SAFE_NO_PAD.decode(payload.trim_end_matches('=')).ok()?;
     let claims: Value = serde_json::from_slice(&bytes).ok()?;
@@ -616,9 +621,27 @@ fn id_token_subject(cfg: &ProviderConfig, jwt: &str) -> Option<String> {
         Some(Value::Array(list)) => list.iter().any(|a| a.as_str() == Some(&cfg.client_id)),
         _ => false,
     };
-    if !aud_ok {
+    aud_ok.then_some(claims)
+}
+
+/// The ID token's email when the provider marks it verified. Only Google is
+/// trusted: Microsoft's `email` claim is not verified by the platform, so
+/// using it could let one account claim another person's invitation.
+fn id_token_verified_email(cfg: &ProviderConfig, jwt: &str) -> Option<String> {
+    if cfg.kind != ProviderKind::Google {
         return None;
     }
+    let claims = id_token_claims(cfg, jwt)?;
+    let verified = matches!(claims.get("email_verified"), Some(Value::Bool(true)))
+        || claims.get("email_verified").and_then(Value::as_str) == Some("true");
+    if !verified {
+        return None;
+    }
+    string_field(&claims, "email").map(|e| e.trim().to_ascii_lowercase())
+}
+
+fn id_token_subject(cfg: &ProviderConfig, jwt: &str) -> Option<String> {
+    let claims = id_token_claims(cfg, jwt)?;
     match cfg.kind {
         // `oid` is stable across applications for the same Microsoft account;
         // `sub` is pairwise per application. Either is stable for this app.
@@ -695,6 +718,28 @@ mod tests {
             q["scope"],
             "Files.ReadWrite.AppFolder offline_access openid email"
         );
+    }
+
+    #[test]
+    fn verified_email_only_from_google_when_verified() {
+        let g = cfg(ProviderKind::Google);
+        let m = cfg(ProviderKind::Microsoft);
+        let ok = jwt(
+            serde_json::json!({ "aud": "client-1", "sub": "g-1", "email": "Ada@Example.org", "email_verified": true }),
+        );
+        assert_eq!(
+            id_token_verified_email(&g, &ok).as_deref(),
+            Some("ada@example.org")
+        );
+        let unverified = jwt(
+            serde_json::json!({ "aud": "client-1", "email": "ada@example.org", "email_verified": false }),
+        );
+        assert_eq!(id_token_verified_email(&g, &unverified), None);
+        let wrong_aud = jwt(
+            serde_json::json!({ "aud": "other", "email": "ada@example.org", "email_verified": true }),
+        );
+        assert_eq!(id_token_verified_email(&g, &wrong_aud), None);
+        assert_eq!(id_token_verified_email(&m, &ok), None);
     }
 
     #[test]

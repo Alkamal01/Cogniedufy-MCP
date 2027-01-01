@@ -27,6 +27,10 @@ pub struct LearnerStorage {
     pub learner_id: String,
     /// Where the data lives, for messages shown to the learner.
     pub location: String,
+    /// Identity an institution hub knows the learner by (storage sign-in only).
+    pub identity: Option<cogniedufy_hub::Identity>,
+    /// Email the storage provider verified, when it did.
+    pub verified_email: Option<String>,
 }
 
 impl LearnerStorage {
@@ -36,7 +40,20 @@ impl LearnerStorage {
             storage,
             learner_id: "local".into(),
             location: location.into(),
+            identity: None,
+            verified_email: None,
         }
+    }
+
+    /// Sets the hub identity and verified email (tests and custom hosts).
+    pub fn with_identity(
+        mut self,
+        identity: cogniedufy_hub::Identity,
+        verified_email: Option<String>,
+    ) -> Self {
+        self.identity = Some(identity);
+        self.verified_email = verified_email;
+        self
     }
 }
 
@@ -77,6 +94,11 @@ pub async fn attach_storage(
                 storage,
                 learner_id: learner_id(grant.provider, &grant.account_id),
                 location: location.into(),
+                identity: Some(cogniedufy_hub::Identity::Storage {
+                    provider: grant.provider.as_str().into(),
+                    account_id: grant.account_id.clone(),
+                }),
+                verified_email: grant.verified_email.clone(),
             });
             next.run(request).await
         }

@@ -33,6 +33,8 @@ Register one app per provider you want to offer. The redirect URI is always
 | `COGNIEDUFY_DROPBOX_CLIENT_ID`, `COGNIEDUFY_DROPBOX_CLIENT_SECRET` | per provider | Dropbox app key and secret. |
 | `COGNIEDUFY_MICROSOFT_CLIENT_ID`, `COGNIEDUFY_MICROSOFT_CLIENT_SECRET` | per provider | Entra app credentials. |
 | `COGNIEDUFY_PROVIDERS` | no | Limit to some providers, for example `google,dropbox`. |
+| `COGNIEDUFY_CONNECTOR_KEY` | no | Turns on institution features. Create it with `cogniedufy-connector generate-connector-key`, which also prints the key id institutions add to their trusted keys. |
+| `COGNIEDUFY_ALLOW_PRIVATE_HUBS` | no | `1` lets the connector reach hubs over plain HTTP or on private addresses. For local testing only. |
 | `PORT` | no | Listening port, default 8080. |
 | `RUST_LOG` | no | Log level, for example `info`. Logs never contain learner data or tokens. |
 
@@ -80,3 +82,9 @@ docker run -p 8081:8080 -v hub-data:/data \
 
 The hub holds only institution data: members, catalogue, seats, inbox and the
 progress summaries learners choose to share.
+
+To let learners join from the connector, add the connector's key id to the hub's
+trusted keys (`PUT /v1/admin/trusted-keys`), invite learners by email or storage
+account, and give them the hub address and cohort id. Email invitations work for
+Google sign-ins, where Google verifies the address; Dropbox and OneDrive learners
+are invited by storage account.

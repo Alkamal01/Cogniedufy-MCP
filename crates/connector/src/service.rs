@@ -17,13 +17,16 @@ learner's own storage. At the start of a chat, call list_courses and get_memory_
 new subject, call create_course with small concepts and their prerequisites. Before teaching, call \
 get_next_activity and follow its activity; after each answer, call record_interaction, then \
 get_next_activity again. Before the chat ends, write a session summary with update_learner_memory \
-(scope session) and call close_session";
+(scope session) and call close_session. For a course joined through join_institution, call \
+share_progress after close_session when the learner agreed to share.";
 
 /// The CogniEdufy MCP server.
 #[derive(Clone)]
 pub struct Connector {
     tool_router: ToolRouter<Self>,
     fixed: Option<LearnerStorage>,
+    /// Institution settings (connector key).
+    pub(crate) institutions: crate::institution::InstitutionSettings,
 }
 
 impl Connector {
@@ -32,6 +35,7 @@ impl Connector {
         Self {
             tool_router: Self::routers(),
             fixed: None,
+            institutions: Default::default(),
         }
     }
 
@@ -40,7 +44,14 @@ impl Connector {
         Self {
             tool_router: Self::routers(),
             fixed: Some(storage),
+            institutions: Default::default(),
         }
+    }
+
+    /// Enables institution features with these settings.
+    pub fn with_institutions(mut self, settings: crate::institution::InstitutionSettings) -> Self {
+        self.institutions = settings;
+        self
     }
 
     fn routers() -> ToolRouter<Self> {
@@ -48,6 +59,7 @@ impl Connector {
             + Self::memory_router()
             + Self::learning_router()
             + Self::evidence_router()
+            + Self::institution_router()
     }
 
     /// The learner storage for this call.

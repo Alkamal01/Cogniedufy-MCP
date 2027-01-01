@@ -42,6 +42,8 @@ pub struct Grant {
     pub expires_at: DateTime<Utc>,
     /// Provider access token cached at issuance, if it was small enough.
     pub provider_access_token: Option<CachedAccessToken>,
+    /// Email the provider verified at sign-in (Google only), lowercased.
+    pub verified_email: Option<String>,
 }
 
 impl Grant {
@@ -57,6 +59,10 @@ impl fmt::Debug for Grant {
             .field("provider", &self.provider)
             .field("refresh_token", &"<redacted>")
             .field("account_id", &"<redacted>")
+            .field(
+                "verified_email",
+                &self.verified_email.as_ref().map(|_| "<redacted>"),
+            )
             .field("client_id", &self.client_id)
             .field("scope", &self.scope)
             .field("resource", &self.resource)
@@ -89,6 +95,8 @@ pub(crate) struct GrantClaims {
     pub auth_time: i64,
     #[serde(rename = "pat", default, skip_serializing_if = "Option::is_none")]
     pub provider_access_token: Option<CachedAccessToken>,
+    #[serde(rename = "e", default, skip_serializing_if = "Option::is_none")]
+    pub verified_email: Option<String>,
 }
 
 impl GrantClaims {
@@ -103,6 +111,7 @@ impl GrantClaims {
             issued_at,
             expires_at,
             provider_access_token: self.provider_access_token,
+            verified_email: self.verified_email,
         }
     }
 }
