@@ -1,0 +1,15 @@
+[package]
+name = "cogniedufy-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+num-bigint = "0.4"
+num-traits = "0.2"
+unicode-general-category = "1.1"

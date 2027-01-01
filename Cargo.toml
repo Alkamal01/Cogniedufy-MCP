@@ -1,0 +1,38 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/engine",
+    "crates/store",
+    "crates/auth",
+    "crates/hub",
+    "crates/connector",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Alkamal01/Cogniedufy-MCP"
+rust-version = "1.85"
+
+[workspace.dependencies]
+cogniedufy-engine = { path = "crates/engine" }
+cogniedufy-store = { path = "crates/store" }
+cogniedufy-auth = { path = "crates/auth" }
+cogniedufy-hub = { path = "crates/hub" }
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["serde", "clock", "std"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+axum = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+tracing = "0.1"
+base64 = "0.22"
+sha2 = "0.10"
+rand = "0.8"
+ed25519-dalek = { version = "2", features = ["rand_core", "serde"] }
+chacha20poly1305 = "0.10"
+async-trait = "0.1"
