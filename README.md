@@ -16,6 +16,45 @@ our servers. CogniEdufy is free and open source under the MIT licence.
   concepts and their prerequisites.
 - Each answer you give updates a knowledge estimate (BKT) and a review schedule
   (FSRS). The next activity comes from those estimates, not from the chat history.
+- Concepts you have learnt come back for review before you forget them.
+
+## Connect your chatbot
+
+1. Open your chatbot's connector settings and add a custom connector with the
+   address `https://<your host>/mcp`.
+2. Sign in when the chatbot asks, and choose Google Drive, Dropbox or OneDrive.
+3. Start a chat: "I want to learn Go concurrency." The chatbot creates the course
+   and asks its first question.
+
+Works on phones too, in any chatbot app that supports custom MCP connectors.
+
+## Your data
+
+CogniEdufy writes a few small JSON files to an app-only folder in your storage. It
+cannot see the rest of your files.
+
+| File | What it holds |
+| --- | --- |
+| `courses/<id>.json` | Course map, knowledge estimates, answers and review dates |
+| `memory.json` | Notes about you and summaries of past sessions |
+| `profile.json` | Your device, goal and preferred language |
+
+The connector keeps nothing between requests. To leave, remove CogniEdufy's access
+in your storage account settings and delete its app data there.
+
+## What the chatbot can do
+
+| Area | Tools |
+| --- | --- |
+| Courses | `create_course`, `add_concepts`, `list_courses` |
+| Learning | `get_next_activity`, `record_interaction`, `close_session` |
+| Progress | `get_learner_state`, `check_mastery`, `get_misconceptions` |
+| Assessments | `prepare_assessment_attempt`, `submit_assessment_attempt`, `transfer_challenge` |
+| Self-awareness | `calibration_check`, `record_calibration_result`, `record_affect` |
+| Memory | `get_memory_state`, `update_learner_memory`, `update_learner_profile` |
+
+Assessments use a rubric fixed before the learner answers, so a pass cannot be
+decided after the fact.
 
 ## Run it
 
@@ -23,13 +62,21 @@ our servers. CogniEdufy is free and open source under the MIT licence.
 cargo build --release --bin cogniedufy-connector
 ```
 
-The connector stores nothing itself, so any host that serves HTTPS will do. See
-[docs/deploy.md](docs/deploy.md). For a desktop MCP client, run it against a local
-folder:
+The connector needs a public HTTPS address and one registered storage app per
+provider. [docs/deploy.md](docs/deploy.md) covers both, plus Docker.
+
+For a desktop MCP client, run it over stdio with a local folder as storage:
 
 ```bash
 cogniedufy-connector stdio --data-dir ~/CogniEdufy
 ```
+
+## Institutions
+
+Schools and training teams can run the optional hub (`cogniedufy-hub`) to manage
+members, cohorts and course catalogues. A learner's full history stays in their
+own storage; only progress they agree to share goes to the hub. Sending that
+progress from the connector is not built yet.
 
 ## Repository
 
@@ -39,10 +86,17 @@ cogniedufy-connector stdio --data-dir ~/CogniEdufy
 | `crates/engine` | Learning engine: BKT, FSRS, prerequisite graphs, activity selection |
 | `crates/store` | Google Drive, Dropbox, OneDrive and local folder storage |
 | `crates/auth` | Sign-in for MCP clients |
-| `crates/hub` | Optional institution hub for schools and training teams |
+| `crates/hub` | Institution hub |
 
-[docs/crates.md](docs/crates.md) lists the tools, the stored files and how the
-crates fit together.
+[docs/crates.md](docs/crates.md) explains how the crates fit together.
+
+## Development
+
+```bash
+cargo fmt --all --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
+```
 
 ## Licence
 
